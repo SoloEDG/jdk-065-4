@@ -1,0 +1,403 @@
+
+========== extract-network ==========
+
+=== generation 2 -> /workspace/jdk-065-0-1代码生成-4/acoustic-board/out/data/network-g2.json
+{
+ "generation": 2,
+ "scaleMm": 120,
+ "tiles": 50,
+ "rawSegments": 150,
+ "nodes": 31,
+ "edges": 80,
+ "cycles": 50,
+ "faces": 50,
+ "minEdgeMm": 28.328157299974755,
+ "maxEdgeMm": 74.16407864998743,
+ "medianEdgeMm": 45.835921350012626,
+ "degreeMin": 4,
+ "degreeMax": 10,
+ "degreeAvg": 5.161290322580645,
+ "outerVertices": 10,
+ "boardDiameterMm": 240.00000000000006,
+ "lengthHistMm": {
+  "30": 10,
+  "50": 50,
+  "70": 20
+ },
+ "crossingWarnings": []
+}
+centerId 15 outerIds 13,8,1,24,29,30,27,17,11,14
+scale 120 mm/unit; board diameter 240 mm
+degree histogram: {"4":10,"5":10,"6":10,"10":1}
+length hist (10mm bins): {"30":10,"50":50,"70":20}
+
+=== generation 3 -> /workspace/jdk-065-0-1代码生成-4/acoustic-board/out/data/network-g3.json
+{
+ "generation": 3,
+ "scaleMm": 200,
+ "tiles": 130,
+ "rawSegments": 390,
+ "nodes": 76,
+ "edges": 205,
+ "cycles": 130,
+ "faces": 130,
+ "minEdgeMm": 29.17960675006307,
+ "maxEdgeMm": 76.39320225002108,
+ "medianEdgeMm": 47.21359549995794,
+ "degreeMin": 4,
+ "degreeMax": 10,
+ "degreeAvg": 5.394736842105263,
+ "outerVertices": 10,
+ "boardDiameterMm": 400.0000000000001,
+ "lengthHistMm": {
+  "30": 25,
+  "50": 135,
+  "80": 45
+ },
+ "crossingWarnings": []
+}
+centerId 38 outerIds 36,25,3,63,74,75,66,41,28,37
+scale 200 mm/unit; board diameter 400 mm
+degree histogram: {"4":35,"5":10,"6":20,"8":5,"10":6}
+length hist (10mm bins): {"30":25,"50":135,"80":45}
+
+========== design-search ==========
+06:02:32    pass 0: J=23.750 deficit=21.82 margin=-7.15 ok=false edges+52 kits+26 (2.7s)
+06:02:35    pass 1: J=13.283 deficit=11.19 margin=-3.28 ok=false edges+29 kits+22 (2.7s)
+06:02:35 pair 1/45 outer[0,1] sep36° -> J=13.28 deficit=11.2 margin=-3.3 ok=false (5.5s)
+06:02:38    pass 0: J=7.432 deficit=4.71 margin=-2.07 ok=false edges+66 kits+45 (2.8s)
+06:02:41    pass 1: J=4.454 deficit=1.81 margin=-0.80 ok=false edges+17 kits+13 (2.8s)
+06:02:41 pair 2/45 outer[0,2] sep72° -> J=4.45 deficit=1.8 margin=-0.8 ok=false (5.6s)
+06:02:44    pass 0: J=19.786 deficit=17.87 margin=-8.37 ok=false edges+67 kits+27 (2.9s)
+06:02:46    pass 1: J=4.916 deficit=3.02 margin=-2.02 ok=false edges+35 kits+25 (3.0s)
+06:02:46 pair 3/45 outer[0,3] sep108° -> J=4.92 deficit=3.0 margin=-2.0 ok=false (5.8s)
+06:02:49    pass 0: J=1.941 deficit=0.15 margin=-0.15 ok=false edges+61 kits+34 (2.8s)
+06:02:52    pass 1: J=1.370 deficit=0.00 margin=0.01 ok=true edges+27 kits+9 (2.8s)
+06:02:52 pair 4/45 outer[0,4] sep144° -> J=1.37 deficit=0.0 margin=0.0 ok=true (5.6s)
+06:02:55    pass 0: J=23.915 deficit=21.36 margin=-7.84 ok=false edges+60 kits+41 (2.8s)
+06:02:58    pass 1: J=10.806 deficit=8.38 margin=-4.39 ok=false edges+43 kits+25 (2.8s)
+06:02:58 pair 5/45 outer[0,5] sep180° -> J=10.81 deficit=8.4 margin=-4.4 ok=false (5.6s)
+06:03:01    pass 0: J=2.521 deficit=0.20 margin=-0.20 ok=false edges+62 kits+41 (2.9s)
+06:03:04    pass 1: J=1.016 deficit=0.00 margin=0.03 ok=true edges+41 kits+25 (2.9s)
+06:03:04 pair 6/45 outer[0,6] sep216° -> J=1.02 deficit=0.0 margin=0.0 ok=true (5.8s)
+06:03:06    pass 0: J=21.031 deficit=19.23 margin=-7.45 ok=false edges+72 kits+29 (2.9s)
+06:03:09    pass 1: J=11.061 deficit=8.90 margin=-4.34 ok=false edges+22 kits+24 (3.0s)
+06:03:09 pair 7/45 outer[0,7] sep252° -> J=11.06 deficit=8.9 margin=-4.3 ok=false (5.8s)
+06:03:12    pass 0: J=5.959 deficit=3.37 margin=-3.37 ok=false edges+56 kits+47 (2.9s)
+06:03:15    pass 1: J=1.905 deficit=0.00 margin=0.04 ok=true edges+44 kits+17 (2.8s)
+06:03:15 pair 8/45 outer[0,8] sep288° -> J=1.90 deficit=0.0 margin=0.0 ok=true (5.8s)
+06:03:18    pass 0: J=24.934 deficit=22.73 margin=-9.54 ok=false edges+48 kits+30 (2.9s)
+06:03:21    pass 1: J=14.961 deficit=12.36 margin=-7.62 ok=false edges+36 kits+22 (2.9s)
+06:03:21 pair 9/45 outer[0,9] sep324° -> J=14.96 deficit=12.4 margin=-7.6 ok=false (5.7s)
+06:03:24    pass 0: J=9.647 deficit=7.12 margin=-3.24 ok=false edges+62 kits+43 (2.9s)
+06:03:27    pass 1: J=3.703 deficit=0.98 margin=-0.46 ok=false edges+34 kits+26 (2.9s)
+06:03:27 pair 10/45 outer[1,2] sep36° -> J=3.70 deficit=1.0 margin=-0.5 ok=false (5.8s)
+06:03:30    pass 0: J=14.950 deficit=12.87 margin=-7.71 ok=false edges+51 kits+36 (2.9s)
+06:03:32    pass 1: J=9.361 deficit=7.44 margin=-4.01 ok=false edges+43 kits+9 (2.9s)
+06:03:32 pair 11/45 outer[1,3] sep72° -> J=9.36 deficit=7.4 margin=-4.0 ok=false (5.8s)
+06:03:35    pass 0: J=5.700 deficit=3.72 margin=-1.23 ok=false edges+61 kits+34 (2.9s)
+06:03:38    pass 1: J=1.618 deficit=0.00 margin=0.12 ok=true edges+29 kits+23 (3.0s)
+06:03:38 pair 12/45 outer[1,4] sep108° -> J=1.62 deficit=0.0 margin=0.1 ok=true (6.0s)
+06:03:41    pass 0: J=16.976 deficit=14.98 margin=-6.76 ok=false edges+65 kits+33 (2.8s)
+06:03:44    pass 1: J=9.666 deficit=7.59 margin=-4.19 ok=false edges+16 kits+12 (2.8s)
+06:03:44 pair 13/45 outer[1,5] sep144° -> J=9.67 deficit=7.6 margin=-4.2 ok=false (5.6s)
+06:03:47    pass 0: J=9.992 deficit=7.53 margin=-3.26 ok=false edges+52 kits+42 (2.8s)
+06:03:50    pass 1: J=2.380 deficit=0.00 margin=0.05 ok=true edges+62 kits+16 (2.8s)
+06:03:50 pair 14/45 outer[1,6] sep180° -> J=2.38 deficit=0.0 margin=0.1 ok=true (5.6s)
+06:03:52    pass 0: J=11.882 deficit=10.02 margin=-3.87 ok=false edges+63 kits+36 (2.8s)
+06:03:55    pass 1: J=7.145 deficit=5.24 margin=-2.93 ok=false edges+24 kits+15 (2.8s)
+06:03:55 pair 15/45 outer[1,7] sep216° -> J=7.14 deficit=5.2 margin=-2.9 ok=false (5.6s)
+06:03:58    pass 0: J=4.087 deficit=1.70 margin=-1.55 ok=false edges+50 kits+42 (2.8s)
+06:04:01    pass 1: J=1.781 deficit=0.01 margin=-0.01 ok=false edges+17 kits+31 (2.8s)
+06:04:01 pair 16/45 outer[1,8] sep252° -> J=1.78 deficit=0.0 margin=-0.0 ok=false (5.6s)
+06:04:04    pass 0: J=25.044 deficit=23.37 margin=-8.73 ok=false edges+40 kits+25 (2.8s)
+06:04:06    pass 1: J=15.362 deficit=13.31 margin=-6.57 ok=false edges+23 kits+21 (2.8s)
+06:04:06 pair 17/45 outer[1,9] sep288° -> J=15.36 deficit=13.3 margin=-6.6 ok=false (5.6s)
+06:04:09    pass 0: J=24.921 deficit=23.16 margin=-8.61 ok=false edges+50 kits+22 (2.9s)
+06:04:12    pass 1: J=19.505 deficit=17.52 margin=-7.06 ok=false edges+18 kits+14 (2.8s)
+06:04:12 pair 18/45 outer[2,3] sep36° -> J=19.51 deficit=17.5 margin=-7.1 ok=false (5.7s)
+06:04:15    pass 0: J=3.431 deficit=0.92 margin=-0.92 ok=false edges+56 kits+42 (2.8s)
+06:04:18    pass 1: J=1.389 deficit=0.00 margin=0.10 ok=true edges+48 kits+24 (2.8s)
+06:04:18 pair 19/45 outer[2,4] sep72° -> J=1.39 deficit=0.0 margin=0.1 ok=true (5.6s)
+06:04:21    pass 0: J=16.387 deficit=14.33 margin=-8.10 ok=false edges+68 kits+35 (2.8s)
+06:04:23    pass 1: J=3.679 deficit=1.83 margin=-1.45 ok=false edges+31 kits+25 (2.8s)
+06:04:23 pair 20/45 outer[2,5] sep108° -> J=3.68 deficit=1.8 margin=-1.4 ok=false (5.7s)
+06:04:26    pass 0: J=2.636 deficit=0.17 margin=-0.11 ok=false edges+66 kits+44 (2.8s)
+06:04:29    pass 1: J=1.698 deficit=0.00 margin=0.18 ok=true edges+18 kits+19 (2.8s)
+06:04:29 pair 21/45 outer[2,6] sep144° -> J=1.70 deficit=0.0 margin=0.2 ok=true (5.6s)
+06:04:32    pass 0: J=16.662 deficit=14.78 margin=-7.03 ok=false edges+64 kits+29 (2.8s)
+06:04:35    pass 1: J=3.455 deficit=1.55 margin=-1.07 ok=false edges+21 kits+24 (2.8s)
+06:04:35 pair 22/45 outer[2,7] sep180° -> J=3.46 deficit=1.5 margin=-1.1 ok=false (5.6s)
+06:04:38    pass 0: J=2.586 deficit=0.26 margin=-0.26 ok=false edges+66 kits+42 (2.9s)
+06:04:40    pass 1: J=1.494 deficit=0.00 margin=0.04 ok=true edges+31 kits+20 (2.8s)
+06:04:40 pair 23/45 outer[2,8] sep216° -> J=1.49 deficit=0.0 margin=0.0 ok=true (5.7s)
+06:04:43    pass 0: J=22.373 deficit=20.55 margin=-8.12 ok=false edges+53 kits+30 (2.8s)
+06:04:46    pass 1: J=10.338 deficit=8.27 margin=-4.47 ok=false edges+25 kits+21 (2.8s)
+06:04:46 pair 24/45 outer[2,9] sep252° -> J=10.34 deficit=8.3 margin=-4.5 ok=false (5.6s)
+06:04:49    pass 0: J=13.797 deficit=11.32 margin=-5.69 ok=false edges+43 kits+39 (2.8s)
+06:04:52    pass 1: J=9.560 deficit=7.04 margin=-3.36 ok=false edges+15 kits+21 (2.8s)
+06:04:52 pair 25/45 outer[3,4] sep36° -> J=9.56 deficit=7.0 margin=-3.4 ok=false (5.6s)
+06:04:55    pass 0: J=23.464 deficit=22.00 margin=-13.32 ok=false edges+51 kits+20 (2.8s)
+06:04:57    pass 1: J=13.006 deficit=11.11 margin=-8.28 ok=false edges+48 kits+16 (2.8s)
+06:04:57 pair 26/45 outer[3,5] sep72° -> J=13.01 deficit=11.1 margin=-8.3 ok=false (5.6s)
+06:05:00    pass 0: J=1.678 deficit=0.00 margin=0.30 ok=true edges+58 kits+30 (2.8s)
+06:05:03    pass 1: J=1.477 deficit=0.02 margin=-0.01 ok=false edges+20 kits+5 (2.8s)
+06:05:03 pair 27/45 outer[3,6] sep108° -> J=1.48 deficit=0.0 margin=-0.0 ok=false (5.6s)
+06:05:06    pass 0: J=13.763 deficit=11.53 margin=-4.36 ok=false edges+62 kits+41 (2.8s)
+06:05:09    pass 1: J=2.949 deficit=0.90 margin=-0.55 ok=false edges+32 kits+21 (2.8s)
+06:05:09 pair 28/45 outer[3,7] sep144° -> J=2.95 deficit=0.9 margin=-0.5 ok=false (5.6s)
+06:05:11    pass 0: J=6.862 deficit=4.73 margin=-2.51 ok=false edges+70 kits+39 (2.8s)
+06:05:14    pass 1: J=0.907 deficit=0.00 margin=0.69 ok=true edges+59 kits+28 (2.8s)
+06:05:14 pair 29/45 outer[3,8] sep180° -> J=0.91 deficit=0.0 margin=0.7 ok=true (5.6s)
+06:05:17    pass 0: J=19.927 deficit=18.11 margin=-12.37 ok=false edges+48 kits+32 (2.8s)
+06:05:20    pass 1: J=4.960 deficit=3.64 margin=-2.73 ok=false edges+35 kits+12 (2.8s)
+06:05:20 pair 30/45 outer[3,9] sep216° -> J=4.96 deficit=3.6 margin=-2.7 ok=false (5.6s)
+06:05:23    pass 0: J=26.489 deficit=24.46 margin=-10.55 ok=false edges+44 kits+28 (2.8s)
+06:05:26    pass 1: J=21.515 deficit=19.17 margin=-7.87 ok=false edges+19 kits+15 (2.8s)
+06:05:26 pair 31/45 outer[4,5] sep36° -> J=21.52 deficit=19.2 margin=-7.9 ok=false (5.6s)
+06:05:28    pass 0: J=6.316 deficit=3.74 margin=-1.47 ok=false edges+46 kits+43 (2.8s)
+06:05:31    pass 1: J=3.398 deficit=0.64 margin=-0.30 ok=false edges+25 kits+11 (2.8s)
+06:05:31 pair 32/45 outer[4,6] sep72° -> J=3.40 deficit=0.6 margin=-0.3 ok=false (5.6s)
+06:05:34    pass 0: J=15.832 deficit=14.03 margin=-7.76 ok=false edges+69 kits+26 (2.8s)
+06:05:37    pass 1: J=8.409 deficit=6.38 margin=-5.97 ok=false edges+40 kits+15 (2.9s)
+06:05:37 pair 33/45 outer[4,7] sep108° -> J=8.41 deficit=6.4 margin=-6.0 ok=false (5.7s)
+06:05:40    pass 0: J=3.678 deficit=1.32 margin=-1.18 ok=false edges+66 kits+45 (2.8s)
+06:05:42    pass 1: J=1.327 deficit=0.00 margin=0.23 ok=true edges+20 kits+28 (2.8s)
+06:05:42 pair 34/45 outer[4,8] sep144° -> J=1.33 deficit=0.0 margin=0.2 ok=true (5.6s)
+06:05:45    pass 0: J=20.912 deficit=18.80 margin=-7.17 ok=false edges+69 kits+31 (2.8s)
+06:05:48    pass 1: J=10.489 deficit=8.51 margin=-4.23 ok=false edges+29 kits+18 (2.8s)
+06:05:48 pair 35/45 outer[4,9] sep180° -> J=10.49 deficit=8.5 margin=-4.2 ok=false (5.6s)
+06:05:51    pass 0: J=8.555 deficit=6.24 margin=-2.84 ok=false edges+41 kits+41 (2.8s)
+06:05:54    pass 1: J=4.265 deficit=1.81 margin=-1.32 ok=false edges+25 kits+20 (2.8s)
+06:05:54 pair 36/45 outer[5,6] sep36° -> J=4.26 deficit=1.8 margin=-1.3 ok=false (5.6s)
+06:05:57    pass 0: J=19.604 deficit=18.09 margin=-11.18 ok=false edges+34 kits+24 (2.8s)
+06:05:59    pass 1: J=16.398 deficit=14.25 margin=-8.93 ok=false edges+9 kits+13 (2.8s)
+06:05:59 pair 37/45 outer[5,7] sep72° -> J=16.40 deficit=14.2 margin=-8.9 ok=false (5.6s)
+06:06:02    pass 0: J=15.504 deficit=13.01 margin=-7.15 ok=false edges+51 kits+43 (2.8s)
+06:06:05    pass 1: J=3.407 deficit=1.56 margin=-1.06 ok=false edges+19 kits+37 (2.8s)
+06:06:05 pair 38/45 outer[5,8] sep108° -> J=3.41 deficit=1.6 margin=-1.1 ok=false (5.6s)
+06:06:08    pass 0: J=15.811 deficit=13.71 margin=-7.39 ok=false edges+57 kits+37 (2.8s)
+06:06:11    pass 1: J=4.431 deficit=2.71 margin=-2.65 ok=false edges+39 kits+27 (2.8s)
+06:06:11 pair 39/45 outer[5,9] sep144° -> J=4.43 deficit=2.7 margin=-2.7 ok=false (5.7s)
+06:06:13    pass 0: J=22.599 deficit=20.80 margin=-11.38 ok=false edges+47 kits+20 (2.8s)
+06:06:16    pass 1: J=12.640 deficit=10.11 margin=-3.93 ok=false edges+22 kits+28 (2.8s)
+06:06:16 pair 40/45 outer[6,7] sep36° -> J=12.64 deficit=10.1 margin=-3.9 ok=false (5.6s)
+06:06:19    pass 0: J=13.619 deficit=11.63 margin=-4.52 ok=false edges+51 kits+32 (2.8s)
+06:06:22    pass 1: J=9.869 deficit=7.63 margin=-2.99 ok=false edges+17 kits+14 (2.8s)
+06:06:22 pair 41/45 outer[6,8] sep72° -> J=9.87 deficit=7.6 margin=-3.0 ok=false (5.6s)
+06:06:25    pass 0: J=20.539 deficit=18.16 margin=-9.91 ok=false edges+56 kits+40 (2.8s)
+06:06:28    pass 1: J=8.795 deficit=7.18 margin=-3.85 ok=false edges+35 kits+30 (2.8s)
+06:06:28 pair 42/45 outer[6,9] sep108° -> J=8.80 deficit=7.2 margin=-3.8 ok=false (5.6s)
+06:06:30    pass 0: J=8.060 deficit=5.58 margin=-5.58 ok=false edges+70 kits+42 (2.8s)
+06:06:33    pass 1: J=5.467 deficit=2.52 margin=-2.18 ok=false edges+14 kits+24 (2.8s)
+06:06:33 pair 43/45 outer[7,8] sep36° -> J=5.47 deficit=2.5 margin=-2.2 ok=false (5.6s)
+06:06:36    pass 0: J=11.957 deficit=9.75 margin=-4.69 ok=false edges+52 kits+38 (2.8s)
+06:06:39    pass 1: J=9.122 deficit=7.14 margin=-3.80 ok=false edges+20 kits+16 (2.9s)
+06:06:39 pair 44/45 outer[7,9] sep72° -> J=9.12 deficit=7.1 margin=-3.8 ok=false (5.7s)
+06:06:42    pass 0: J=23.711 deficit=21.80 margin=-7.92 ok=false edges+48 kits+26 (2.8s)
+06:06:44    pass 1: J=18.856 deficit=16.86 margin=-6.22 ok=false edges+24 kits+15 (2.8s)
+06:06:44 pair 45/45 outer[8,9] sep36° -> J=18.86 deficit=16.9 margin=-6.2 ok=false (5.6s)
+06:06:44 Stage1 检查点已写入 scan-checkpoint.json
+06:06:44 
+=== Stage2 候选 #1 pair=63,28 (outer 3,8) 粗扫 J=0.907 ===
+06:07:02    pass 0: J=0.639 deficit=0.00 margin=0.26 ok=true edges+14 kits+5 (17.2s)
+06:07:19    pass 1: J=0.560 deficit=0.00 margin=1.23 ok=true edges+11 kits+1 (17.3s)
+06:07:36    pass 2: J=0.531 deficit=0.00 margin=1.07 ok=true edges+8 kits+0 (17.3s)
+06:07:54    pass 3: J=0.526 deficit=0.00 margin=1.20 ok=true edges+1 kits+0 (17.3s)
+06:08:11    pass 4: J=0.521 deficit=0.00 margin=1.26 ok=true edges+2 kits+0 (17.4s)
+06:08:30    pass 5: J=0.521 deficit=0.00 margin=1.26 ok=true edges+0 kits+0 (19.5s)
+06:08:48    pass 0: J=29.713 deficit=28.80 margin=-18.32 ok=false edges+33 kits+14 (17.4s)
+06:09:05    pass 1: J=17.642 deficit=15.86 margin=-9.75 ok=false edges+16 kits+32 (17.2s)
+06:09:22    pass 2: J=6.533 deficit=4.28 margin=-2.55 ok=false edges+26 kits+31 (17.2s)
+06:09:40    pass 3: J=2.023 deficit=0.33 margin=-0.33 ok=false edges+30 kits+22 (17.2s)
+06:09:57    pass 0: J=3.176 deficit=1.10 margin=-1.10 ok=false edges+52 kits+40 (17.2s)
+06:10:14    pass 1: J=1.057 deficit=0.00 margin=0.28 ok=true edges+29 kits+22 (17.2s)
+06:10:32    pass 2: J=0.857 deficit=0.00 margin=0.05 ok=true edges+20 kits+4 (17.6s)
+06:10:49    pass 3: J=0.668 deficit=0.00 margin=1.28 ok=true edges+13 kits+4 (17.1s)
+06:11:06    pass 0: J=12.343 deficit=10.14 margin=-5.95 ok=false edges+59 kits+33 (17.1s)
+06:11:23    pass 1: J=2.045 deficit=0.47 margin=-0.47 ok=false edges+42 kits+17 (17.1s)
+06:11:40    pass 2: J=1.220 deficit=0.00 margin=0.02 ok=true edges+22 kits+6 (17.1s)
+06:11:58    pass 3: J=1.180 deficit=0.00 margin=0.03 ok=true edges+10 kits+0 (17.3s)
+06:11:58 Stage2 #1 密网格复核: ok=true deficit=0.00 margin=1.06
+06:11:58 
+=== Stage2 候选 #2 pair=36,66 (outer 0,6) 粗扫 J=1.016 ===
+06:12:15    pass 0: J=0.996 deficit=0.00 margin=0.08 ok=true edges+13 kits+1 (17.2s)
+06:12:32    pass 1: J=0.979 deficit=0.00 margin=0.09 ok=true edges+3 kits+0 (17.2s)
+06:12:49    pass 2: J=0.979 deficit=0.00 margin=0.09 ok=true edges+0 kits+0 (17.1s)
+06:13:06    pass 0: J=22.090 deficit=20.66 margin=-14.73 ok=false edges+60 kits+23 (17.1s)
+06:13:24    pass 1: J=14.866 deficit=12.89 margin=-9.49 ok=false edges+14 kits+21 (17.1s)
+06:13:41    pass 2: J=11.546 deficit=9.11 margin=-7.07 ok=false edges+12 kits+22 (17.4s)
+06:13:58    pass 3: J=2.098 deficit=0.05 margin=-0.05 ok=false edges+26 kits+25 (17.2s)
+06:14:16    pass 0: J=4.609 deficit=2.61 margin=-1.45 ok=false edges+72 kits+38 (17.3s)
+06:14:33    pass 1: J=0.804 deficit=0.00 margin=0.01 ok=true edges+44 kits+28 (17.2s)
+06:14:50    pass 2: J=0.761 deficit=0.00 margin=0.07 ok=true edges+13 kits+0 (17.2s)
+06:15:07    pass 3: J=0.732 deficit=0.00 margin=0.09 ok=true edges+10 kits+0 (17.2s)
+06:15:24    pass 0: J=20.517 deficit=17.95 margin=-7.68 ok=false edges+50 kits+42 (17.3s)
+06:15:42    pass 1: J=3.854 deficit=1.71 margin=-1.05 ok=false edges+42 kits+15 (17.4s)
+06:15:59    pass 2: J=2.034 deficit=0.13 margin=-0.13 ok=false edges+12 kits+6 (17.2s)
+06:16:16    pass 3: J=1.476 deficit=0.00 margin=0.34 ok=true edges+16 kits+8 (17.2s)
+06:16:16 Stage2 #2 密网格复核: ok=true deficit=0.00 margin=0.06
+06:16:16 
+=== Stage2 候选 #3 pair=74,28 (outer 4,8) 粗扫 J=1.327 ===
+06:16:34    pass 0: J=0.997 deficit=0.00 margin=0.25 ok=true edges+19 kits+9 (17.2s)
+06:16:51    pass 1: J=0.943 deficit=0.00 margin=0.12 ok=true edges+5 kits+1 (17.2s)
+06:17:08    pass 2: J=0.874 deficit=0.00 margin=0.16 ok=true edges+8 kits+1 (17.2s)
+06:17:25    pass 3: J=0.841 deficit=0.00 margin=0.09 ok=true edges+8 kits+0 (17.2s)
+06:17:43    pass 4: J=0.841 deficit=0.00 margin=0.09 ok=true edges+0 kits+0 (17.3s)
+06:18:00    pass 0: J=26.051 deficit=23.99 margin=-9.10 ok=false edges+55 kits+36 (17.3s)
+06:18:17    pass 1: J=12.314 deficit=9.94 margin=-3.84 ok=false edges+28 kits+27 (17.2s)
+06:18:34    pass 2: J=5.531 deficit=3.18 margin=-1.58 ok=false edges+27 kits+24 (17.3s)
+06:18:52    pass 3: J=2.931 deficit=0.80 margin=-0.68 ok=false edges+23 kits+12 (17.4s)
+06:19:09    pass 0: J=13.489 deficit=10.68 margin=-5.57 ok=false edges+52 kits+53 (17.2s)
+06:19:27    pass 1: J=10.370 deficit=8.51 margin=-4.72 ok=false edges+24 kits+25 (17.4s)
+06:19:44    pass 2: J=7.331 deficit=5.53 margin=-3.79 ok=false edges+18 kits+8 (17.5s)
+06:20:02    pass 3: J=5.716 deficit=3.97 margin=-3.21 ok=false edges+14 kits+3 (17.5s)
+06:20:19    pass 0: J=24.506 deficit=22.11 margin=-10.42 ok=false edges+49 kits+22 (17.6s)
+06:20:37    pass 1: J=20.537 deficit=18.30 margin=-8.38 ok=false edges+8 kits+15 (17.3s)
+06:20:54    pass 2: J=15.026 deficit=12.87 margin=-6.11 ok=false edges+15 kits+10 (17.3s)
+06:21:11    pass 3: J=14.559 deficit=12.35 margin=-6.10 ok=false edges+3 kits+4 (17.2s)
+06:21:11 Stage2 #3 密网格复核: ok=true deficit=0.00 margin=0.07
+06:21:11 
+=== 选定 A2: receivers 63 / 28 (outer 3,8, sep 180°), dense margin=1.06 ok=true ===
+06:21:11 A0 dense: ok=false margin=-35.28 | R1B1 min -10.5 mean -6.3 | R2B2 min -47.3 mean -14.3 | xt 8.3/8.1
+06:21:11 A1 dense: ok=false margin=-26.86 | R1B1 min -16.9 mean -6.9 | R2B2 min -38.9 mean -15.1 | xt 2.2/2.9
+06:21:11 A2 dense: ok=true margin=1.06 | R1B1 min -10.6 mean -3.2 | R2B2 min -10.9 mean -5.5 | xt -19.9/-15.2
+06:21:12 A3 目标谷点: R2 @ 2272Hz = -47.3dB
+06:21:12 A3 主导回路 C49 (6 边) 吸声后 Δ=18.82dB; top5: C49:18.82 C66:8.88 C53:8.01 C54:7.91 C75:7.83
+06:21:12 A3 枚举 64 组合: -47.3dB -> -56.4dB @ 2272Hz
+06:21:12 
+写入 designs.json，总耗时 1122.1s
+
+========== polish-design ==========
+06:21:12 抛光前 A2 密网格(step2): ok=true margin=1.063 deficit=0
+06:21:46   [main] pass 0: J=0.527 deficit=0.00 margin=1.06 ok=true (33.8s)
+06:22:20   [kick6] pass 0: J=0.806 deficit=0.02 margin=-0.02 ok=false (33.8s)
+06:22:53   [kick6] pass 1: J=0.614 deficit=0.00 margin=0.08 ok=true (33.7s)
+06:23:27   [kick6] pass 2: J=0.511 deficit=0.00 margin=1.53 ok=true (33.8s)
+06:23:27   -> kick6 刷新最优 J=0.511
+06:24:01   [kick14] pass 0: J=0.745 deficit=0.00 margin=0.16 ok=true (33.8s)
+06:24:37   [kick14] pass 1: J=0.552 deficit=0.00 margin=0.51 ok=true (35.9s)
+06:25:14   [kick14] pass 2: J=0.544 deficit=0.00 margin=0.69 ok=true (36.6s)
+06:25:52   [kick24] pass 0: J=0.972 deficit=0.01 margin=-0.01 ok=false (38.1s)
+06:26:26   [kick24] pass 1: J=0.708 deficit=0.00 margin=0.24 ok=true (33.9s)
+06:26:59   [kick24] pass 2: J=0.653 deficit=0.00 margin=0.22 ok=true (33.8s)
+06:27:33   [kick24] pass 3: J=0.648 deficit=0.00 margin=0.33 ok=true (33.8s)
+06:27:34 抛光后 A2 密网格(step2): ok=true margin=1.53 deficit=0
+06:27:34   R1B1 min -10.1 mean -2.9 | R2B2 min -10.5 mean -5.1 | xt -17.9/-15.6
+06:27:34 designs.json 已更新（原搜索 A2 -> designs.A2Search）
+
+========== final-feasibility ==========
+06:27:34 Phase A: step2 密网格 CD（无复杂度惩罚）...
+06:29:10   [g2] pass0: deficit=0.000 margin=2.27 ok=true (96.5s)
+06:30:38   [g2] pass1: deficit=0.000 margin=2.55 ok=true (88.2s)
+06:32:03   [g2] pass2: deficit=0.000 margin=2.74 ok=true (84.9s)
+06:33:28   [g2] pass3: deficit=0.000 margin=2.90 ok=true (85.0s)
+06:33:28 Phase B: step1 终检并对最紧频点单频下降 ...
+06:33:29 step1 终检: ok=true margin=2.89 deficit=0.000
+06:33:29   R1B1 min -7.18@623 mean -3.94 | R2B2 min -9.04@1869 mean -4.11
+06:33:29   xt R1/B2 -17.02@1150 | R2/B1 -21.04@710
+06:34:54   [g2-rebalance] pass0: deficit=0.000 margin=2.91 ok=true (85.1s)
+06:36:20   [g2-rebalance] pass1: deficit=0.000 margin=2.93 ok=true (85.4s)
+06:36:20 最终 step1: ok=true margin=2.924 deficit=0
+06:36:20   R1B1 min -8.24@200 mean -3.53 | R2B2 min -9.07@2137 mean -4.08
+06:36:20   xt R1/B2 -18.32@1582 | R2/B1 -19.96@560
+06:36:20 designs.json A2 已更新为最终可行性版（抛光版备份 A2Polished）
+
+========== make-demo-a3 ==========
+06:36:20 A3 目标谷: R2 @ 2272Hz = -47.3 dB
+06:36:20 主导回路 C49 (6边) Δ=18.82dB；簇 top: C49,C66,C53,C54,C75,C76
+06:36:20 局部变量域: 131 条边, 39 个节点
+06:36:20   A3 CD pass 0: |H|=1.508e-5 = -96.4 dB improved=true
+06:36:20   A3 CD pass 1: |H|=5.722e-6 = -104.8 dB improved=true
+06:36:20   A3 CD pass 2: |H|=5.706e-6 = -104.9 dB improved=true
+06:36:20   A3 CD pass 3: |H|=5.661e-6 = -104.9 dB improved=true
+06:36:20   A3 CD pass 4: |H|=5.661e-6 = -104.9 dB improved=false
+06:36:21 A3 完成: 目标点 -47.3dB -> -104.9dB；带内最深 -104.9dB@2272Hz
+06:36:21 designs.json 的 A3 已更新（原 A3 备份为 A3Search）
+
+========== solve-final ==========
+06:36:21 求解 A0 (A0-all-hard) ...
+06:36:21   A0: ok=false margin=-35.30 R1B1 min=-10.5 mean=-6.3 | R2B2 min=-47.3 mean=-14.3 | xt 8.3/8.1
+06:36:21 求解 A1 (A1-heuristic) ...
+06:36:22   A1: ok=false margin=-27.65 R1B1 min=-16.9 mean=-7.0 | R2B2 min=-39.6 mean=-15.1 | xt 2.2/2.9
+06:36:22 求解 A2 (A2-final) ...
+06:36:23   A2: ok=true margin=2.92 R1B1 min=-8.2 mean=-3.5 | R2B2 min=-9.1 mean=-4.1 | xt -18.3/-20.0
+06:36:23 求解 A3 (A3-loop-cancel-tuned) ...
+06:36:24   A3: ok=false margin=-92.94 R1B1 min=-9.2 mean=-3.6 | R2B2 min=-104.9 mean=-14.7 | xt 0.3/9.0
+06:36:24 A0 回路排名完成: A0-R1-B1-worst@510:C119(0.72dB) | A0-R2-B2-worst@2271:C49(18.91dB) | A0-R1-B2-xt-peak@1707:C76(6.68dB) | A0-R2-B1-xt-peak@200:C78(0.23dB)
+06:36:24 A2 回路排名完成: A2-R1-B1-min@200:C104(0.45dB) | A2-R2-B2-min@2137:C43(2.87dB) | A2-R1-B2-xtmax@1582:C111(29.64dB) | A2-R2-B1-xtmax@560:C48(1.81dB)
+06:36:24 蒙特卡洛 240 样本 × 776 频点 ...
+06:36:30   MC 40/240  良率 90%  (6s)
+06:36:36   MC 80/240  良率 93%  (12s)
+06:36:42   MC 120/240  良率 92%  (18s)
+06:36:48   MC 160/240  良率 93%  (24s)
+06:36:54   MC 200/240  良率 94%  (30s)
+06:37:01   MC 240/240  良率 93%  (36s)
+06:37:01 MC 完成: 全规格良率 93.3%  分项 {"pass1":1,"pass2":0.992,"xt1":0.933,"xt2":1}  耗时 36s
+06:37:01 路线 R1: S N38 -> R N63: 最少 3 跳；最短几何 200 mm，途经 H×3/D×0
+06:37:01 路线 R2: S N38 -> R N28: 最少 4 跳；最短几何 200 mm，途经 H×3/D×1
+06:37:01 写入 results.json
+
+========== render-audio ==========
+06:37:01 合成两段音段 ...
+06:37:01   wav seg1-low-220-440Hz.wav 3.38s 317KB
+06:37:01   wav seg2-high-1175-2349Hz.wav 3.46s 324KB
+06:37:01   wav source-mix.wav 3.46s 324KB
+06:37:01 求解 A0 音频复响应网格 (6000 频点) ...
+06:37:02 求解 A1 音频复响应网格 (6000 频点) ...
+06:37:03 求解 A2 音频复响应网格 (6000 频点) ...
+06:37:04 求解 A3 音频复响应网格 (6000 频点) ...
+06:37:05 渲染 A0 ...
+06:37:05   wav R1-A0.wav 3.46s 324KB
+06:37:05   wav R2-A0.wav 3.46s 324KB
+06:37:05 渲染 A1 ...
+06:37:05   wav R1-A1.wav 3.46s 324KB
+06:37:05   wav R2-A1.wav 3.46s 324KB
+06:37:05 渲染 A2 ...
+06:37:05   wav R1-A2.wav 3.46s 324KB
+06:37:05   wav R2-A2.wav 3.46s 324KB
+06:37:05   wav A2-R1-stem-seg1-low.wav 3.38s 317KB
+06:37:05   wav A2-R1-stem-seg2-high-crosstalk.wav 3.46s 324KB
+06:37:05   wav A2-R2-stem-seg1-low-crosstalk.wav 3.38s 317KB
+06:37:05   wav A2-R2-stem-seg2-high.wav 3.46s 324KB
+06:37:05 渲染 A3 ...
+06:37:06   wav R1-A3.wav 3.46s 324KB
+06:37:06   wav R2-A3.wav 3.46s 324KB
+06:37:06 生成对数扫频并经 A2 渲染 ...
+06:37:06   wav sweep-log-80-3600.wav 6.00s 563KB
+06:37:06   wav sweep-R1-A2.wav 6.00s 563KB
+06:37:06   wav sweep-R2-A2.wav 6.00s 563KB
+06:37:06 从交付扫频 WAV 反卷积复核 ...
+06:37:06 扫频复核误差 R1 RMS=0.04dB max=0.17 | R2 RMS=0.02dB max=0.15
+06:37:06 音频与复核数据写出完成 -> out/audio, out/data/sweep-verify.json
+
+========== make-figures ==========
+fig fig-response-R1.svg 98.4KB
+fig fig-response-R2.svg 98.4KB
+fig fig-margins.svg 7.3KB
+fig fig-loop-ranking-A0.svg 4.0KB
+fig fig-loop-ranking-A2.svg 4.2KB
+fig fig-loop-roundtrip-A0.svg 11.2KB
+fig fig-loop-roundtrip-A2.svg 11.2KB
+fig fig-uncertainty.svg 18.7KB
+fig fig-sweep-verify.svg 11.0KB
+fig fig-board-A2.svg 50.5KB
+fig fig-board-A0-cancel.svg 50.8KB
+全部图生成完毕 -> /workspace/jdk-065-0-1代码生成-4/acoustic-board/out/figures
+
+========== make-fabrication ==========
+fab strips-cut-list.csv 205 rows
+fab strip-BOM.csv 2 rows
+fab stock-cutting-plan.csv 205 rows
+fab stock-bars-summary.csv 23 rows
+fab nodes-cut-list.csv 76 rows
+fab node-BOM.csv 6 rows
+fab parts-BOM.csv 12 rows
+fab board-layout.svg 56KB
+fab assembly-guide.md 4463 chars
+kitCounts {"K0":35,"K1":12,"K2":9,"K3":17,"SRC":1,"RCV":2} strip { H: 120, D: 85 } stockBars { H: 13, D: 10 }
+
+========== build-report ==========
+report-data.js 319KB; acoustic-engine.js copied
+
+全部完成。打开 report/index.html 或运行 node tools/serve.cjs

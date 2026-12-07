@@ -1,0 +1,116 @@
+{
+ "sr": 48000,
+ "files": [
+  {
+   "name": "seg1-low-220-440Hz.wav",
+   "seconds": 3.38,
+   "bytes": 324524
+  },
+  {
+   "name": "seg2-high-1175-2349Hz.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "source-mix.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R1-A0.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R2-A0.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R1-A1.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R2-A1.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R1-A2.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R2-A2.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "A2-R1-stem-seg1-low.wav",
+   "seconds": 3.38,
+   "bytes": 324524
+  },
+  {
+   "name": "A2-R1-stem-seg2-high-crosstalk.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "A2-R2-stem-seg1-low-crosstalk.wav",
+   "seconds": 3.38,
+   "bytes": 324524
+  },
+  {
+   "name": "A2-R2-stem-seg2-high.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R1-A3.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "R2-A3.wav",
+   "seconds": 3.46,
+   "bytes": 332204
+  },
+  {
+   "name": "sweep-log-80-3600.wav",
+   "seconds": 6,
+   "bytes": 576044
+  },
+  {
+   "name": "sweep-R1-A2.wav",
+   "seconds": 6,
+   "bytes": 576044
+  },
+  {
+   "name": "sweep-R2-A2.wav",
+   "seconds": 6,
+   "bytes": 576044
+  }
+ ],
+ "note": "per-arrangement common listening gain; see render-audio.cjs header",
+ "A0": {
+  "listeningGain": 1.0052,
+  "rawPeakR1": 0.795,
+  "rawPeakR2": 0.915
+ },
+ "A1": {
+  "listeningGain": 1.8055,
+  "rawPeakR1": 0.432,
+  "rawPeakR2": 0.51
+ },
+ "A2": {
+  "listeningGain": 2.5917,
+  "rawPeakR1": 0.355,
+  "rawPeakR2": 0.318
+ },
+ "A3": {
+  "listeningGain": 0.8631,
+  "rawPeakR1": 1.066,
+  "rawPeakR2": 1.028
+ }
+}

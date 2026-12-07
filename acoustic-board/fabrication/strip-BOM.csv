@@ -1,0 +1,3 @@
+﻿strip_type,name,quantity_segments,total_length_m,bore_mm,outer_dia_mm,material,acoustic_note
+H,H 型硬壁光面导声条,120,6.14,12,16,硬质光滑圆管（6063 铝合金 / 硬 PVC），内壁光整,"c_eff≈343m/s, α@1kHz≈0.13Np/m"
+D,D 型阻尼复合导声条,85,4.40,12,16,内壁多孔阻尼衬层复合管（聚酯纤维+阻尼胶），同外径/内径,"c_eff≈250m/s, α@1kHz≈1.15Np/m（含衬层）"

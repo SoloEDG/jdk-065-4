@@ -1,0 +1,395 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1160" viewBox="0 0 1240 1160" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="1160" fill="#f7f4ec"/>
+<circle cx="530.0" cy="580.0" r="2.4" fill="none" stroke="#d9d2c0" stroke-width="1.2" stroke-dasharray="3 6"/>
+<circle cx="530.0" cy="580.0" r="2.3" fill="none" stroke="#e6e0cf" stroke-width="1"/>
+<text x="530" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3a">准晶边网声学样板 · 拼装与钻孔模板（A2 布置，比例 200 mm/单位）</text>
+<text x="530" y="55" text-anchor="middle" font-size="12.5" fill="#6a7682">76 节点 / 205 条段；坐标原点=中心 N38；红色★=声源，红/绿方块=R1/R2；所有节点编号已标注</text>
+<line x1="814.3" y1="487.6" x2="922.9" y2="522.9" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E0 D 47.2mm family4</title></line>
+<line x1="881.4" y1="580.0" x2="922.9" y2="522.9" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E1 D 29.2mm family1</title></line>
+<line x1="814.3" y1="487.6" x2="881.4" y2="580.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E2 H 47.2mm family3</title></line>
+<line x1="814.3" y1="487.6" x2="990.0" y2="430.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E3 D 76.4mm family0</title></line>
+<line x1="922.9" y1="522.9" x2="990.0" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E4 H 47.2mm family1</title></line>
+<line x1="990.0" y1="615.3" x2="990.0" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E5 D 47.2mm family2</title></line>
+<line x1="881.4" y1="580.0" x2="990.0" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E6 D 76.4mm family3</title></line>
+<line x1="881.4" y1="580.0" x2="990.0" y2="615.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E7 H 47.2mm family4</title></line>
+<line x1="922.9" y1="522.9" x2="990.0" y2="615.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E8 D 47.2mm family3</title></line>
+<line x1="990.0" y1="615.3" x2="990.0" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E9 H 76.4mm family2</title></line>
+<line x1="705.7" y1="522.9" x2="814.3" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E10 H 47.2mm family0</title></line>
+<line x1="705.7" y1="637.1" x2="814.3" y2="487.6" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E11 D 76.4mm family1</title></line>
+<line x1="705.7" y1="637.1" x2="705.7" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E12 H 47.2mm family2</title></line>
+<line x1="638.6" y1="615.3" x2="705.7" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E13 H 47.2mm family1</title></line>
+<line x1="530.0" y1="580.0" x2="705.7" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E14 H 76.4mm family0</title></line>
+<line x1="530.0" y1="580.0" x2="638.6" y2="615.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E15 D 47.2mm family4</title></line>
+<line x1="638.6" y1="615.3" x2="705.7" y2="637.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E16 H 29.2mm family4</title></line>
+<line x1="881.4" y1="694.2" x2="990.0" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E17 H 47.2mm family4</title></line>
+<line x1="881.4" y1="580.0" x2="881.4" y2="694.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E18 D 47.2mm family2</title></line>
+<line x1="814.3" y1="601.8" x2="881.4" y2="694.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E19 D 47.2mm family3</title></line>
+<line x1="705.7" y1="637.1" x2="881.4" y2="694.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E20 D 76.4mm family4</title></line>
+<line x1="705.7" y1="637.1" x2="814.3" y2="601.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E21 H 47.2mm family0</title></line>
+<line x1="814.3" y1="601.8" x2="881.4" y2="580.0" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E22 D 29.2mm family0</title></line>
+<line x1="814.3" y1="601.8" x2="814.3" y2="487.6" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E23 D 47.2mm family2</title></line>
+<line x1="814.3" y1="487.6" x2="881.4" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E24 H 47.2mm family1</title></line>
+<line x1="814.3" y1="373.4" x2="881.4" y2="395.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E25 D 29.2mm family4</title></line>
+<line x1="814.3" y1="487.6" x2="814.3" y2="373.4" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E26 D 47.2mm family2</title></line>
+<line x1="881.4" y1="395.3" x2="990.0" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E27 H 47.2mm family4</title></line>
+<line x1="814.3" y1="188.7" x2="881.4" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E28 D 47.2mm family3</title></line>
+<line x1="814.3" y1="373.4" x2="814.3" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E29 H 76.4mm family2</title></line>
+<line x1="814.3" y1="373.4" x2="881.4" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E30 D 47.2mm family1</title></line>
+<line x1="881.4" y1="395.3" x2="881.4" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E31 D 47.2mm family2</title></line>
+<line x1="881.4" y1="281.1" x2="990.0" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E32 H 76.4mm family3</title></line>
+<line x1="638.6" y1="430.5" x2="814.3" y2="487.6" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E33 D 76.4mm family4</title></line>
+<line x1="638.6" y1="430.5" x2="705.7" y2="522.9" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E34 D 47.2mm family3</title></line>
+<line x1="597.1" y1="487.6" x2="705.7" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E35 H 47.2mm family4</title></line>
+<line x1="530.0" y1="580.0" x2="597.1" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E36 H 47.2mm family1</title></line>
+<line x1="597.1" y1="487.6" x2="638.6" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E37 H 29.2mm family1</title></line>
+<line x1="747.2" y1="281.1" x2="814.3" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E38 H 47.2mm family1</title></line>
+<line x1="747.2" y1="281.1" x2="814.3" y2="373.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E39 H 47.2mm family3</title></line>
+<line x1="747.2" y1="395.3" x2="747.2" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E40 H 47.2mm family2</title></line>
+<line x1="638.6" y1="430.5" x2="747.2" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E41 H 76.4mm family1</title></line>
+<line x1="638.6" y1="430.5" x2="747.2" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E42 H 47.2mm family0</title></line>
+<line x1="747.2" y1="395.3" x2="814.3" y2="373.4" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E43 D 29.2mm family0</title></line>
+<line x1="747.2" y1="395.3" x2="814.3" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E44 H 47.2mm family3</title></line>
+<line x1="530.0" y1="281.1" x2="597.1" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E45 H 47.2mm family1</title></line>
+<line x1="597.1" y1="188.7" x2="638.6" y2="245.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E46 D 29.2mm family3</title></line>
+<line x1="530.0" y1="281.1" x2="638.6" y2="245.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E47 H 47.2mm family0</title></line>
+<line x1="530.0" y1="281.1" x2="530.0" y2="96.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E48 D 76.4mm family2</title></line>
+<line x1="530.0" y1="96.3" x2="597.1" y2="188.7" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E49 D 47.2mm family3</title></line>
+<line x1="705.7" y1="153.4" x2="814.3" y2="188.7" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E50 D 47.2mm family4</title></line>
+<line x1="638.6" y1="245.8" x2="814.3" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E51 H 76.4mm family0</title></line>
+<line x1="638.6" y1="245.8" x2="705.7" y2="153.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E52 H 47.2mm family1</title></line>
+<line x1="597.1" y1="188.7" x2="705.7" y2="153.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E53 H 47.2mm family0</title></line>
+<line x1="530.0" y1="96.3" x2="705.7" y2="153.4" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E54 D 76.4mm family4</title></line>
+<line x1="530.0" y1="395.3" x2="530.0" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E55 H 47.2mm family2</title></line>
+<line x1="530.0" y1="281.1" x2="638.6" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E56 H 76.4mm family3</title></line>
+<line x1="530.0" y1="395.3" x2="638.6" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E57 H 47.2mm family4</title></line>
+<line x1="530.0" y1="395.3" x2="597.1" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E58 H 47.2mm family3</title></line>
+<line x1="530.0" y1="580.0" x2="530.0" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E59 H 76.4mm family2</title></line>
+<line x1="638.6" y1="245.8" x2="747.2" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E60 D 47.2mm family4</title></line>
+<line x1="638.6" y1="316.3" x2="747.2" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E61 D 47.2mm family0</title></line>
+<line x1="638.6" y1="430.5" x2="638.6" y2="316.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E62 H 47.2mm family2</title></line>
+<line x1="638.6" y1="316.3" x2="638.6" y2="245.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E63 D 29.2mm family2</title></line>
+<line x1="530.0" y1="281.1" x2="638.6" y2="316.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E64 H 47.2mm family4</title></line>
+<line x1="462.9" y1="188.7" x2="530.0" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E65 H 47.2mm family3</title></line>
+<line x1="462.9" y1="188.7" x2="421.4" y2="245.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E66 H 29.2mm family1</title></line>
+<line x1="421.4" y1="245.8" x2="530.0" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E67 D 47.2mm family4</title></line>
+<line x1="462.9" y1="188.7" x2="530.0" y2="96.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E68 D 47.2mm family1</title></line>
+<line x1="354.3" y1="153.4" x2="245.7" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E69 H 47.2mm family0</title></line>
+<line x1="421.4" y1="245.8" x2="245.7" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E70 H 76.4mm family4</title></line>
+<line x1="421.4" y1="245.8" x2="354.3" y2="153.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E71 H 47.2mm family3</title></line>
+<line x1="462.9" y1="188.7" x2="354.3" y2="153.4" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E72 D 47.2mm family4</title></line>
+<line x1="354.3" y1="153.4" x2="530.0" y2="96.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E73 D 76.4mm family0</title></line>
+<line x1="421.4" y1="430.5" x2="530.0" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E74 H 76.4mm family1</title></line>
+<line x1="421.4" y1="430.5" x2="530.0" y2="395.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E75 D 47.2mm family0</title></line>
+<line x1="462.9" y1="487.6" x2="530.0" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E76 H 47.2mm family1</title></line>
+<line x1="462.9" y1="487.6" x2="530.0" y2="580.0" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E77 D 47.2mm family3</title></line>
+<line x1="462.9" y1="487.6" x2="421.4" y2="430.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E78 H 29.2mm family3</title></line>
+<line x1="312.8" y1="281.1" x2="245.7" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E79 H 47.2mm family3</title></line>
+<line x1="421.4" y1="245.8" x2="312.8" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E80 H 47.2mm family0</title></line>
+<line x1="421.4" y1="316.3" x2="312.8" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E81 H 47.2mm family4</title></line>
+<line x1="421.4" y1="430.5" x2="312.8" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E82 H 76.4mm family3</title></line>
+<line x1="421.4" y1="430.5" x2="421.4" y2="316.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E83 H 47.2mm family2</title></line>
+<line x1="421.4" y1="316.3" x2="421.4" y2="245.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E84 H 29.2mm family2</title></line>
+<line x1="421.4" y1="316.3" x2="530.0" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E85 H 47.2mm family0</title></line>
+<line x1="245.7" y1="487.6" x2="178.6" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E86 H 47.2mm family3</title></line>
+<line x1="245.7" y1="373.4" x2="178.6" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E87 H 29.2mm family0</title></line>
+<line x1="245.7" y1="487.6" x2="245.7" y2="373.4" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E88 D 47.2mm family2</title></line>
+<line x1="245.7" y1="487.6" x2="70.0" y2="430.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E89 D 76.4mm family4</title></line>
+<line x1="178.6" y1="395.3" x2="70.0" y2="430.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E90 D 47.2mm family0</title></line>
+<line x1="245.7" y1="188.7" x2="178.6" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E91 H 47.2mm family1</title></line>
+<line x1="245.7" y1="373.4" x2="245.7" y2="188.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E92 H 76.4mm family2</title></line>
+<line x1="245.7" y1="373.4" x2="178.6" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E93 H 47.2mm family3</title></line>
+<line x1="178.6" y1="395.3" x2="178.6" y2="281.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E94 D 47.2mm family2</title></line>
+<line x1="178.6" y1="281.1" x2="70.0" y2="430.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E95 D 76.4mm family1</title></line>
+<line x1="354.3" y1="522.9" x2="245.7" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E96 H 47.2mm family4</title></line>
+<line x1="421.4" y1="430.5" x2="245.7" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E97 H 76.4mm family0</title></line>
+<line x1="421.4" y1="430.5" x2="354.3" y2="522.9" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E98 D 47.2mm family1</title></line>
+<line x1="462.9" y1="487.6" x2="354.3" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E99 H 47.2mm family0</title></line>
+<line x1="354.3" y1="522.9" x2="530.0" y2="580.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E100 H 76.4mm family4</title></line>
+<line x1="312.8" y1="281.1" x2="245.7" y2="373.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E101 H 47.2mm family1</title></line>
+<line x1="312.8" y1="395.3" x2="312.8" y2="281.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E102 H 47.2mm family2</title></line>
+<line x1="421.4" y1="430.5" x2="312.8" y2="395.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E103 H 47.2mm family4</title></line>
+<line x1="312.8" y1="395.3" x2="245.7" y2="373.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E104 H 29.2mm family4</title></line>
+<line x1="312.8" y1="395.3" x2="245.7" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E105 H 47.2mm family1</title></line>
+<line x1="245.7" y1="487.6" x2="137.1" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E106 H 47.2mm family0</title></line>
+<line x1="178.6" y1="580.0" x2="137.1" y2="522.9" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E107 D 29.2mm family3</title></line>
+<line x1="245.7" y1="487.6" x2="178.6" y2="580.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E108 H 47.2mm family1</title></line>
+<line x1="137.1" y1="522.9" x2="70.0" y2="430.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E109 D 47.2mm family3</title></line>
+<line x1="70.0" y1="615.3" x2="70.0" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E110 D 47.2mm family2</title></line>
+<line x1="178.6" y1="580.0" x2="70.0" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E111 D 76.4mm family1</title></line>
+<line x1="178.6" y1="580.0" x2="70.0" y2="615.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E112 H 47.2mm family0</title></line>
+<line x1="137.1" y1="522.9" x2="70.0" y2="615.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E113 H 47.2mm family1</title></line>
+<line x1="70.0" y1="615.3" x2="70.0" y2="430.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E114 D 76.4mm family2</title></line>
+<line x1="354.3" y1="637.1" x2="245.7" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E115 H 76.4mm family3</title></line>
+<line x1="354.3" y1="637.1" x2="354.3" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E116 H 47.2mm family2</title></line>
+<line x1="421.4" y1="615.3" x2="354.3" y2="522.9" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E117 H 47.2mm family3</title></line>
+<line x1="421.4" y1="615.3" x2="530.0" y2="580.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E118 H 47.2mm family0</title></line>
+<line x1="421.4" y1="615.3" x2="354.3" y2="637.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E119 H 29.2mm family0</title></line>
+<line x1="178.6" y1="694.2" x2="70.0" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E120 H 47.2mm family0</title></line>
+<line x1="178.6" y1="694.2" x2="178.6" y2="580.0" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E121 D 47.2mm family2</title></line>
+<line x1="245.7" y1="601.8" x2="178.6" y2="694.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E122 H 47.2mm family1</title></line>
+<line x1="354.3" y1="637.1" x2="178.6" y2="694.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E123 D 76.4mm family0</title></line>
+<line x1="354.3" y1="637.1" x2="245.7" y2="601.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E124 H 47.2mm family4</title></line>
+<line x1="245.7" y1="601.8" x2="178.6" y2="580.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E125 H 29.2mm family4</title></line>
+<line x1="245.7" y1="601.8" x2="245.7" y2="487.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E126 H 47.2mm family2</title></line>
+<line x1="354.3" y1="821.8" x2="245.7" y2="857.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E127 D 47.2mm family0</title></line>
+<line x1="245.7" y1="786.6" x2="245.7" y2="857.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E128 D 29.2mm family2</title></line>
+<line x1="354.3" y1="821.8" x2="245.7" y2="786.6" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E129 D 47.2mm family4</title></line>
+<line x1="354.3" y1="821.8" x2="245.7" y2="971.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E130 D 76.4mm family1</title></line>
+<line x1="245.7" y1="857.1" x2="245.7" y2="971.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E131 H 47.2mm family2</title></line>
+<line x1="137.1" y1="821.8" x2="70.0" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E132 D 47.2mm family3</title></line>
+<line x1="245.7" y1="786.6" x2="70.0" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E133 H 76.4mm family4</title></line>
+<line x1="245.7" y1="786.6" x2="137.1" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E134 D 47.2mm family0</title></line>
+<line x1="245.7" y1="857.1" x2="137.1" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E135 H 47.2mm family4</title></line>
+<line x1="245.7" y1="971.3" x2="137.1" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E136 D 76.4mm family3</title></line>
+<line x1="421.4" y1="729.5" x2="354.3" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E137 H 47.2mm family1</title></line>
+<line x1="354.3" y1="637.1" x2="354.3" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E138 D 76.4mm family2</title></line>
+<line x1="421.4" y1="729.5" x2="354.3" y2="637.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E139 D 47.2mm family3</title></line>
+<line x1="421.4" y1="615.3" x2="421.4" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E140 H 47.2mm family2</title></line>
+<line x1="421.4" y1="729.5" x2="530.0" y2="580.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E141 H 76.4mm family1</title></line>
+<line x1="245.7" y1="786.6" x2="178.6" y2="694.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E142 H 47.2mm family3</title></line>
+<line x1="287.2" y1="729.5" x2="178.6" y2="694.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E143 H 47.2mm family4</title></line>
+<line x1="354.3" y1="637.1" x2="287.2" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E144 H 47.2mm family1</title></line>
+<line x1="287.2" y1="729.5" x2="245.7" y2="786.6" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E145 D 29.2mm family1</title></line>
+<line x1="354.3" y1="821.8" x2="287.2" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E146 H 47.2mm family3</title></line>
+<line x1="354.3" y1="821.8" x2="354.3" y2="936.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E147 H 47.2mm family2</title></line>
+<line x1="421.4" y1="914.2" x2="354.3" y2="936.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E148 H 29.2mm family0</title></line>
+<line x1="421.4" y1="914.2" x2="354.3" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E149 D 47.2mm family3</title></line>
+<line x1="354.3" y1="936.0" x2="245.7" y2="971.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E150 H 47.2mm family0</title></line>
+<line x1="530.0" y1="1063.7" x2="421.4" y2="1028.4" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E151 D 47.2mm family4</title></line>
+<line x1="530.0" y1="1063.7" x2="421.4" y2="914.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E152 H 76.4mm family3</title></line>
+<line x1="421.4" y1="914.2" x2="421.4" y2="1028.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E153 H 47.2mm family2</title></line>
+<line x1="421.4" y1="1028.4" x2="354.3" y2="936.0" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E154 D 47.2mm family3</title></line>
+<line x1="421.4" y1="1028.4" x2="245.7" y2="971.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E155 D 76.4mm family4</title></line>
+<line x1="530.0" y1="764.7" x2="354.3" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E156 H 76.4mm family0</title></line>
+<line x1="530.0" y1="764.7" x2="421.4" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E157 H 47.2mm family4</title></line>
+<line x1="530.0" y1="694.2" x2="421.4" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E158 H 47.2mm family0</title></line>
+<line x1="530.0" y1="694.2" x2="530.0" y2="580.0" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E159 D 47.2mm family2</title></line>
+<line x1="530.0" y1="694.2" x2="530.0" y2="764.7" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E160 H 29.2mm family2</title></line>
+<line x1="530.0" y1="949.5" x2="530.0" y2="1063.7" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E161 D 47.2mm family2</title></line>
+<line x1="530.0" y1="949.5" x2="421.4" y2="914.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E162 D 47.2mm family4</title></line>
+<line x1="530.0" y1="949.5" x2="462.9" y2="857.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E163 D 47.2mm family3</title></line>
+<line x1="530.0" y1="764.7" x2="530.0" y2="949.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E164 D 76.4mm family2</title></line>
+<line x1="530.0" y1="764.7" x2="462.9" y2="857.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E165 H 47.2mm family1</title></line>
+<line x1="462.9" y1="857.1" x2="421.4" y2="914.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E166 H 29.2mm family1</title></line>
+<line x1="462.9" y1="857.1" x2="354.3" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E167 H 47.2mm family4</title></line>
+<line x1="705.7" y1="821.8" x2="705.7" y2="936.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E168 H 47.2mm family2</title></line>
+<line x1="638.6" y1="914.2" x2="705.7" y2="936.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E169 H 29.2mm family4</title></line>
+<line x1="638.6" y1="914.2" x2="705.7" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E170 D 47.2mm family1</title></line>
+<line x1="705.7" y1="821.8" x2="814.3" y2="971.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E171 H 76.4mm family3</title></line>
+<line x1="705.7" y1="936.0" x2="814.3" y2="971.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E172 D 47.2mm family4</title></line>
+<line x1="530.0" y1="1063.7" x2="638.6" y2="1028.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E173 H 47.2mm family0</title></line>
+<line x1="530.0" y1="1063.7" x2="638.6" y2="914.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E174 D 76.4mm family1</title></line>
+<line x1="638.6" y1="914.2" x2="638.6" y2="1028.4" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E175 H 47.2mm family2</title></line>
+<line x1="638.6" y1="1028.4" x2="705.7" y2="936.0" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E176 H 47.2mm family1</title></line>
+<line x1="638.6" y1="1028.4" x2="814.3" y2="971.3" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E177 H 76.4mm family0</title></line>
+<line x1="638.6" y1="729.5" x2="705.7" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E178 H 47.2mm family3</title></line>
+<line x1="530.0" y1="764.7" x2="705.7" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E179 H 76.4mm family4</title></line>
+<line x1="530.0" y1="764.7" x2="638.6" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E180 H 47.2mm family0</title></line>
+<line x1="530.0" y1="694.2" x2="638.6" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E181 D 47.2mm family4</title></line>
+<line x1="530.0" y1="580.0" x2="638.6" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E182 H 76.4mm family3</title></line>
+<line x1="530.0" y1="949.5" x2="638.6" y2="914.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E183 H 47.2mm family0</title></line>
+<line x1="530.0" y1="949.5" x2="597.1" y2="857.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E184 D 47.2mm family1</title></line>
+<line x1="530.0" y1="764.7" x2="597.1" y2="857.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E185 D 47.2mm family3</title></line>
+<line x1="597.1" y1="857.1" x2="638.6" y2="914.2" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E186 H 29.2mm family3</title></line>
+<line x1="597.1" y1="857.1" x2="705.7" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E187 D 47.2mm family0</title></line>
+<line x1="705.7" y1="821.8" x2="814.3" y2="857.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E188 H 47.2mm family4</title></line>
+<line x1="814.3" y1="786.6" x2="814.3" y2="857.1" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E189 D 29.2mm family2</title></line>
+<line x1="705.7" y1="821.8" x2="814.3" y2="786.6" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E190 H 47.2mm family0</title></line>
+<line x1="814.3" y1="857.1" x2="814.3" y2="971.3" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E191 D 47.2mm family2</title></line>
+<line x1="922.9" y1="821.8" x2="990.0" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E192 D 47.2mm family1</title></line>
+<line x1="814.3" y1="786.6" x2="990.0" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E193 H 76.4mm family0</title></line>
+<line x1="814.3" y1="786.6" x2="922.9" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E194 D 47.2mm family4</title></line>
+<line x1="814.3" y1="857.1" x2="922.9" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E195 D 47.2mm family0</title></line>
+<line x1="814.3" y1="971.3" x2="922.9" y2="821.8" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E196 H 76.4mm family1</title></line>
+<line x1="705.7" y1="637.1" x2="705.7" y2="821.8" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E197 D 76.4mm family2</title></line>
+<line x1="638.6" y1="729.5" x2="705.7" y2="637.1" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E198 H 47.2mm family1</title></line>
+<line x1="638.6" y1="615.3" x2="638.6" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E199 D 47.2mm family2</title></line>
+<line x1="814.3" y1="786.6" x2="881.4" y2="694.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E200 D 47.2mm family1</title></line>
+<line x1="772.8" y1="729.5" x2="881.4" y2="694.2" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E201 D 47.2mm family0</title></line>
+<line x1="705.7" y1="637.1" x2="772.8" y2="729.5" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E202 D 47.2mm family3</title></line>
+<line x1="772.8" y1="729.5" x2="814.3" y2="786.6" stroke="#2f7f8c" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E203 D 29.2mm family3</title></line>
+<line x1="705.7" y1="821.8" x2="772.8" y2="729.5" stroke="#c9822e" stroke-width="2.2" opacity="0.92" stroke-linecap="round"><title>edge E204 H 47.2mm family1</title></line>
+<circle cx="530.0" cy="694.2" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N0 K2 大开强阻 (0,-47mm) deg?</title></circle>
+<text x="536.0" y="689.2" font-size="8.5" fill="#46525e" opacity="0.85">0</text>
+<circle cx="530.0" cy="764.7" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N1 K0 封腔硬节点 (0,-76mm) deg?</title></circle>
+<text x="536.0" y="759.7" font-size="8.5" fill="#46525e" opacity="0.85">1</text>
+<circle cx="530.0" cy="949.5" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N2 K2 大开强阻 (0,-153mm) deg?</title></circle>
+<text x="536.0" y="944.5" font-size="8.5" fill="#46525e" opacity="0.85">2</text>
+<circle cx="530.0" cy="1063.7" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N3 K0 封腔硬节点 (0,-200mm) deg?</title></circle>
+<text x="536.0" y="1058.7" font-size="8.5" fill="#46525e" opacity="0.85">3</text>
+<circle cx="462.9" cy="857.1" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N4 K1 微开轻阻 (-28,-115mm) deg?</title></circle>
+<text x="468.9" y="852.1" font-size="8.5" fill="#46525e" opacity="0.85">4</text>
+<circle cx="462.9" cy="487.6" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N5 K0 封腔硬节点 (-28,38mm) deg?</title></circle>
+<text x="468.9" y="482.6" font-size="8.5" fill="#46525e" opacity="0.85">5</text>
+<circle cx="462.9" cy="188.7" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N6 K2 大开强阻 (-28,162mm) deg?</title></circle>
+<text x="468.9" y="183.7" font-size="8.5" fill="#46525e" opacity="0.85">6</text>
+<circle cx="421.4" cy="615.3" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N7 K1 微开轻阻 (-45,-15mm) deg?</title></circle>
+<text x="427.4" y="610.3" font-size="8.5" fill="#46525e" opacity="0.85">7</text>
+<circle cx="421.4" cy="729.5" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N8 K1 微开轻阻 (-45,-62mm) deg?</title></circle>
+<text x="427.4" y="724.5" font-size="8.5" fill="#46525e" opacity="0.85">8</text>
+<circle cx="421.4" cy="914.2" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N9 K3 开口无阻 (-45,-138mm) deg?</title></circle>
+<text x="427.4" y="909.2" font-size="8.5" fill="#46525e" opacity="0.85">9</text>
+<circle cx="421.4" cy="1028.4" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N10 K0 封腔硬节点 (-45,-185mm) deg?</title></circle>
+<text x="427.4" y="1023.4" font-size="8.5" fill="#46525e" opacity="0.85">10</text>
+<circle cx="421.4" cy="430.5" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N11 K0 封腔硬节点 (-45,62mm) deg?</title></circle>
+<text x="427.4" y="425.5" font-size="8.5" fill="#46525e" opacity="0.85">11</text>
+<circle cx="421.4" cy="316.3" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N12 K0 封腔硬节点 (-45,109mm) deg?</title></circle>
+<text x="427.4" y="311.3" font-size="8.5" fill="#46525e" opacity="0.85">12</text>
+<circle cx="421.4" cy="245.8" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N13 K0 封腔硬节点 (-45,138mm) deg?</title></circle>
+<text x="427.4" y="240.8" font-size="8.5" fill="#46525e" opacity="0.85">13</text>
+<circle cx="354.3" cy="637.1" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N14 K0 封腔硬节点 (-73,-24mm) deg?</title></circle>
+<text x="360.3" y="632.1" font-size="8.5" fill="#46525e" opacity="0.85">14</text>
+<circle cx="354.3" cy="821.8" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N15 K0 封腔硬节点 (-73,-100mm) deg?</title></circle>
+<text x="360.3" y="816.8" font-size="8.5" fill="#46525e" opacity="0.85">15</text>
+<circle cx="354.3" cy="936.0" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N16 K1 微开轻阻 (-73,-147mm) deg?</title></circle>
+<text x="360.3" y="931.0" font-size="8.5" fill="#46525e" opacity="0.85">16</text>
+<circle cx="354.3" cy="522.9" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N17 K3 开口无阻 (-73,24mm) deg?</title></circle>
+<text x="360.3" y="517.9" font-size="8.5" fill="#46525e" opacity="0.85">17</text>
+<circle cx="354.3" cy="153.4" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N18 K3 开口无阻 (-73,176mm) deg?</title></circle>
+<text x="360.3" y="148.4" font-size="8.5" fill="#46525e" opacity="0.85">18</text>
+<circle cx="312.8" cy="395.3" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N19 K3 开口无阻 (-90,76mm) deg?</title></circle>
+<text x="318.8" y="390.3" font-size="8.5" fill="#46525e" opacity="0.85">19</text>
+<circle cx="312.8" cy="281.1" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N20 K3 开口无阻 (-90,124mm) deg?</title></circle>
+<text x="318.8" y="276.1" font-size="8.5" fill="#46525e" opacity="0.85">20</text>
+<circle cx="287.2" cy="729.5" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N21 K2 大开强阻 (-100,-62mm) deg?</title></circle>
+<text x="293.2" y="724.5" font-size="8.5" fill="#46525e" opacity="0.85">21</text>
+<circle cx="245.7" cy="601.8" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N22 K1 微开轻阻 (-118,-9mm) deg?</title></circle>
+<text x="251.7" y="596.8" font-size="8.5" fill="#46525e" opacity="0.85">22</text>
+<circle cx="245.7" cy="786.6" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N23 K3 开口无阻 (-118,-85mm) deg?</title></circle>
+<text x="251.7" y="781.6" font-size="8.5" fill="#46525e" opacity="0.85">23</text>
+<circle cx="245.7" cy="857.1" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N24 K2 大开强阻 (-118,-115mm) deg?</title></circle>
+<text x="251.7" y="852.1" font-size="8.5" fill="#46525e" opacity="0.85">24</text>
+<circle cx="245.7" cy="971.3" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N25 K0 封腔硬节点 (-118,-162mm) deg?</title></circle>
+<text x="251.7" y="966.3" font-size="8.5" fill="#46525e" opacity="0.85">25</text>
+<circle cx="245.7" cy="487.6" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N26 K0 封腔硬节点 (-118,38mm) deg?</title></circle>
+<text x="251.7" y="482.6" font-size="8.5" fill="#46525e" opacity="0.85">26</text>
+<circle cx="245.7" cy="373.4" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N27 K0 封腔硬节点 (-118,85mm) deg?</title></circle>
+<text x="251.7" y="368.4" font-size="8.5" fill="#46525e" opacity="0.85">27</text>
+<circle cx="178.6" cy="694.2" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N29 K0 封腔硬节点 (-145,-47mm) deg?</title></circle>
+<text x="184.6" y="689.2" font-size="8.5" fill="#46525e" opacity="0.85">29</text>
+<circle cx="178.6" cy="580.0" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N30 K0 封腔硬节点 (-145,0mm) deg?</title></circle>
+<text x="184.6" y="575.0" font-size="8.5" fill="#46525e" opacity="0.85">30</text>
+<circle cx="178.6" cy="395.3" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N31 K1 微开轻阻 (-145,76mm) deg?</title></circle>
+<text x="184.6" y="390.3" font-size="8.5" fill="#46525e" opacity="0.85">31</text>
+<circle cx="178.6" cy="281.1" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N32 K3 开口无阻 (-145,124mm) deg?</title></circle>
+<text x="184.6" y="276.1" font-size="8.5" fill="#46525e" opacity="0.85">32</text>
+<circle cx="137.1" cy="821.8" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N33 K0 封腔硬节点 (-162,-100mm) deg?</title></circle>
+<text x="143.1" y="816.8" font-size="8.5" fill="#46525e" opacity="0.85">33</text>
+<circle cx="137.1" cy="522.9" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N34 K2 大开强阻 (-162,24mm) deg?</title></circle>
+<text x="143.1" y="517.9" font-size="8.5" fill="#46525e" opacity="0.85">34</text>
+<circle cx="70.0" cy="615.3" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N35 K1 微开轻阻 (-190,-15mm) deg?</title></circle>
+<text x="76.0" y="610.3" font-size="8.5" fill="#46525e" opacity="0.85">35</text>
+<circle cx="70.0" cy="729.5" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N36 K2 大开强阻 (-190,-62mm) deg?</title></circle>
+<text x="76.0" y="724.5" font-size="8.5" fill="#46525e" opacity="0.85">36</text>
+<circle cx="70.0" cy="430.5" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N37 K0 封腔硬节点 (-190,62mm) deg?</title></circle>
+<text x="76.0" y="425.5" font-size="8.5" fill="#46525e" opacity="0.85">37</text>
+<circle cx="530.0" cy="395.3" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N39 K3 开口无阻 (0,76mm) deg?</title></circle>
+<text x="536.0" y="390.3" font-size="8.5" fill="#46525e" opacity="0.85">39</text>
+<circle cx="530.0" cy="281.1" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N40 K3 开口无阻 (0,124mm) deg?</title></circle>
+<text x="536.0" y="276.1" font-size="8.5" fill="#46525e" opacity="0.85">40</text>
+<circle cx="530.0" cy="96.3" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N41 K0 封腔硬节点 (0,200mm) deg?</title></circle>
+<text x="536.0" y="91.3" font-size="8.5" fill="#46525e" opacity="0.85">41</text>
+<circle cx="597.1" cy="857.1" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N42 K0 封腔硬节点 (28,-115mm) deg?</title></circle>
+<text x="603.1" y="852.1" font-size="8.5" fill="#46525e" opacity="0.85">42</text>
+<circle cx="597.1" cy="487.6" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N43 K0 封腔硬节点 (28,38mm) deg?</title></circle>
+<text x="603.1" y="482.6" font-size="8.5" fill="#46525e" opacity="0.85">43</text>
+<circle cx="597.1" cy="188.7" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N44 K0 封腔硬节点 (28,162mm) deg?</title></circle>
+<text x="603.1" y="183.7" font-size="8.5" fill="#46525e" opacity="0.85">44</text>
+<circle cx="638.6" cy="615.3" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N45 K2 大开强阻 (45,-15mm) deg?</title></circle>
+<text x="644.6" y="610.3" font-size="8.5" fill="#46525e" opacity="0.85">45</text>
+<circle cx="638.6" cy="729.5" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N46 K0 封腔硬节点 (45,-62mm) deg?</title></circle>
+<text x="644.6" y="724.5" font-size="8.5" fill="#46525e" opacity="0.85">46</text>
+<circle cx="638.6" cy="914.2" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N47 K0 封腔硬节点 (45,-138mm) deg?</title></circle>
+<text x="644.6" y="909.2" font-size="8.5" fill="#46525e" opacity="0.85">47</text>
+<circle cx="638.6" cy="1028.4" r="4.6" fill="#4e8f6b" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N48 K2 大开强阻 (45,-185mm) deg?</title></circle>
+<text x="644.6" y="1023.4" font-size="8.5" fill="#46525e" opacity="0.85">48</text>
+<circle cx="638.6" cy="430.5" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N49 K0 封腔硬节点 (45,62mm) deg?</title></circle>
+<text x="644.6" y="425.5" font-size="8.5" fill="#46525e" opacity="0.85">49</text>
+<circle cx="638.6" cy="316.3" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N50 K3 开口无阻 (45,109mm) deg?</title></circle>
+<text x="644.6" y="311.3" font-size="8.5" fill="#46525e" opacity="0.85">50</text>
+<circle cx="638.6" cy="245.8" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N51 K3 开口无阻 (45,138mm) deg?</title></circle>
+<text x="644.6" y="240.8" font-size="8.5" fill="#46525e" opacity="0.85">51</text>
+<circle cx="705.7" cy="637.1" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N52 K1 微开轻阻 (73,-24mm) deg?</title></circle>
+<text x="711.7" y="632.1" font-size="8.5" fill="#46525e" opacity="0.85">52</text>
+<circle cx="705.7" cy="821.8" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N53 K0 封腔硬节点 (73,-100mm) deg?</title></circle>
+<text x="711.7" y="816.8" font-size="8.5" fill="#46525e" opacity="0.85">53</text>
+<circle cx="705.7" cy="936.0" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N54 K0 封腔硬节点 (73,-147mm) deg?</title></circle>
+<text x="711.7" y="931.0" font-size="8.5" fill="#46525e" opacity="0.85">54</text>
+<circle cx="705.7" cy="522.9" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N55 K1 微开轻阻 (73,24mm) deg?</title></circle>
+<text x="711.7" y="517.9" font-size="8.5" fill="#46525e" opacity="0.85">55</text>
+<circle cx="705.7" cy="153.4" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N56 K1 微开轻阻 (73,176mm) deg?</title></circle>
+<text x="711.7" y="148.4" font-size="8.5" fill="#46525e" opacity="0.85">56</text>
+<circle cx="747.2" cy="395.3" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N57 K0 封腔硬节点 (90,76mm) deg?</title></circle>
+<text x="753.2" y="390.3" font-size="8.5" fill="#46525e" opacity="0.85">57</text>
+<circle cx="747.2" cy="281.1" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N58 K0 封腔硬节点 (90,124mm) deg?</title></circle>
+<text x="753.2" y="276.1" font-size="8.5" fill="#46525e" opacity="0.85">58</text>
+<circle cx="772.8" cy="729.5" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N59 K0 封腔硬节点 (100,-62mm) deg?</title></circle>
+<text x="778.8" y="724.5" font-size="8.5" fill="#46525e" opacity="0.85">59</text>
+<circle cx="814.3" cy="601.8" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N60 K1 微开轻阻 (118,-9mm) deg?</title></circle>
+<text x="820.3" y="596.8" font-size="8.5" fill="#46525e" opacity="0.85">60</text>
+<circle cx="814.3" cy="786.6" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N61 K0 封腔硬节点 (118,-85mm) deg?</title></circle>
+<text x="820.3" y="781.6" font-size="8.5" fill="#46525e" opacity="0.85">61</text>
+<circle cx="814.3" cy="857.1" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N62 K0 封腔硬节点 (118,-115mm) deg?</title></circle>
+<text x="820.3" y="852.1" font-size="8.5" fill="#46525e" opacity="0.85">62</text>
+<circle cx="814.3" cy="487.6" r="4.6" fill="#7aa6c2" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N64 K1 微开轻阻 (118,38mm) deg?</title></circle>
+<text x="820.3" y="482.6" font-size="8.5" fill="#46525e" opacity="0.85">64</text>
+<circle cx="814.3" cy="373.4" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N65 K3 开口无阻 (118,85mm) deg?</title></circle>
+<text x="820.3" y="368.4" font-size="8.5" fill="#46525e" opacity="0.85">65</text>
+<circle cx="814.3" cy="188.7" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N66 K3 开口无阻 (118,162mm) deg?</title></circle>
+<text x="820.3" y="183.7" font-size="8.5" fill="#46525e" opacity="0.85">66</text>
+<circle cx="881.4" cy="580.0" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N67 K3 开口无阻 (145,0mm) deg?</title></circle>
+<text x="887.4" y="575.0" font-size="8.5" fill="#46525e" opacity="0.85">67</text>
+<circle cx="881.4" cy="694.2" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N68 K0 封腔硬节点 (145,-47mm) deg?</title></circle>
+<text x="887.4" y="689.2" font-size="8.5" fill="#46525e" opacity="0.85">68</text>
+<circle cx="881.4" cy="395.3" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N69 K3 开口无阻 (145,76mm) deg?</title></circle>
+<text x="887.4" y="390.3" font-size="8.5" fill="#46525e" opacity="0.85">69</text>
+<circle cx="881.4" cy="281.1" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N70 K0 封腔硬节点 (145,124mm) deg?</title></circle>
+<text x="887.4" y="276.1" font-size="8.5" fill="#46525e" opacity="0.85">70</text>
+<circle cx="922.9" cy="821.8" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N71 K0 封腔硬节点 (162,-100mm) deg?</title></circle>
+<text x="928.9" y="816.8" font-size="8.5" fill="#46525e" opacity="0.85">71</text>
+<circle cx="922.9" cy="522.9" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N72 K0 封腔硬节点 (162,24mm) deg?</title></circle>
+<text x="928.9" y="517.9" font-size="8.5" fill="#46525e" opacity="0.85">72</text>
+<circle cx="990.0" cy="615.3" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N73 K3 开口无阻 (190,-15mm) deg?</title></circle>
+<text x="996.0" y="610.3" font-size="8.5" fill="#46525e" opacity="0.85">73</text>
+<circle cx="990.0" cy="729.5" r="4.6" fill="#b06a8f" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N74 K3 开口无阻 (190,-62mm) deg?</title></circle>
+<text x="996.0" y="724.5" font-size="8.5" fill="#46525e" opacity="0.85">74</text>
+<circle cx="990.0" cy="430.5" r="4.6" fill="#8a94a6" stroke="#ffffff" stroke-width="1.3" opacity="0.98"><title>N75 K0 封腔硬节点 (190,62mm) deg?</title></circle>
+<text x="996.0" y="425.5" font-size="8.5" fill="#46525e" opacity="0.85">75</text>
+<polygon points="530,567 533.8,574.7 542.4,576 536.2,582 537.6,590.5 530,586.5 522.4,590.5 523.8,582 517.6,576 526.2,574.7" fill="#c0392b" stroke="#fff" stroke-width="1.6"><title>声源 S @ N38（中心十辐交汇）</title></polygon>
+<text x="546.0" y="570.0" font-size="15" font-weight="800" fill="#c0392b">S 声源</text>
+<text x="546.0" y="586.0" font-size="11.5" fill="#7a3b34">N38 · 压力源 P=1</text>
+<rect x="803.3" y="960.3" width="22" height="22" rx="4" fill="#d1495b" stroke="#fff" stroke-width="2"><title>R1 接收端一 @ N63</title></rect>
+<text x="814.3" y="975.8" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+<text x="832.3" y="967.3" font-size="15" font-weight="800" fill="#d1495b">R1 接收端一</text>
+<text x="832.3" y="984.3" font-size="11.5" fill="#46525e">N63 · 低段 B1</text>
+<rect x="234.7" y="177.7" width="22" height="22" rx="4" fill="#2e7d32" stroke="#fff" stroke-width="2"><title>R2 接收端二 @ N28</title></rect>
+<text x="245.7" y="193.2" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+<text x="263.7" y="184.7" font-size="15" font-weight="800" fill="#2e7d32">R2 接收端二</text>
+<text x="263.7" y="201.7" font-size="11.5" fill="#46525e">N28 · 高段 B2</text>
+<line x1="70" y1="1126" x2="311.8" y2="1126" stroke="#33414f" stroke-width="3"/>
+<line x1="70" y1="1120" x2="70" y2="1132" stroke="#33414f" stroke-width="2"/>
+<line x1="311.8" y1="1120" x2="311.8" y2="1132" stroke="#33414f" stroke-width="2"/>
+<text x="190.91898428053204" y="1117" text-anchor="middle" font-size="12.5" fill="#33414f">100 mm</text>
+<rect x="996" y="62" width="224" height="250" rx="10" fill="#ffffff" opacity="0.95" stroke="#d8d4c8"/>
+<text x="1008" y="84" font-size="14" font-weight="800" fill="#1f2d3a">图例</text>
+<line x1="1008" x2="1042" y1="104" y2="104" stroke="#c9822e" stroke-width="4" stroke-dasharray=""/>
+<text x="1050" y="108" font-size="12.5" fill="#2c3a47">H 硬壁导声条</text>
+<line x1="1008" x2="1042" y1="127" y2="127" stroke="#2f7f8c" stroke-width="4" stroke-dasharray=""/>
+<text x="1050" y="131" font-size="12.5" fill="#2c3a47">D 阻尼导声条</text>
+<text x="1008" y="158" font-size="12.5" font-weight="700" fill="#2c3a47">节点套件（开口/阻尼）</text>
+<circle cx="1016" cy="174" r="6" fill="#8a94a6" stroke="#fff" stroke-width="1.2"/>
+<text x="1030" y="178" font-size="11.5" fill="#2c3a47">K0 封腔硬节点</text>
+<circle cx="1016" cy="193" r="6" fill="#7aa6c2" stroke="#fff" stroke-width="1.2"/>
+<text x="1030" y="197" font-size="11.5" fill="#2c3a47">K1 微开轻阻</text>
+<circle cx="1016" cy="212" r="6" fill="#4e8f6b" stroke="#fff" stroke-width="1.2"/>
+<text x="1030" y="216" font-size="11.5" fill="#2c3a47">K2 大开强阻</text>
+<circle cx="1016" cy="231" r="6" fill="#b06a8f" stroke="#fff" stroke-width="1.2"/>
+<text x="1030" y="235" font-size="11.5" fill="#2c3a47">K3 开口无阻</text>
+<polygon points="1016,247 1018.1,252.1 1023.6,252.5 1019.4,256.1 1020.7,261.5 1016,258.6 1011.3,261.5 1012.6,256.1 1008.4,252.5 1013.9,252.1" fill="#c0392b"/>
+<text x="1030" y="260" font-size="12" fill="#2c3a47">声源（中心节点）</text>
+<rect x="1009" y="271" width="14" height="14" rx="3" fill="#d1495b"/>
+<text x="1030" y="282" font-size="12" fill="#2c3a47">R1 低段接收端</text>
+<rect x="1009" y="293" width="14" height="14" rx="3" fill="#2e7d32"/>
+<text x="1030" y="304" font-size="12" fill="#2c3a47">R2 高段接收端</text>
+<text x="530" y="1146" text-anchor="middle" font-size="11.5" fill="#8a8372">按 strips-cut-list.csv 切割条段、nodes-cut-list.csv 定位节点；本图坐标单位 mm，比例尺见左下角。</text>
+</svg>

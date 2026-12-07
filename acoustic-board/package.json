@@ -1,0 +1,22 @@
+{
+  "name": "quasicrystal-acoustic-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "准晶边网双音段声学路由样板：网络求解、合成、复核与拼装交付（零依赖 Node）",
+  "type": "commonjs",
+  "scripts": {
+    "extract": "node tools/extract-network.cjs",
+    "verify-fidelity": "node tools/verify-fidelity.cjs",
+    "design": "node tools/design-search.cjs",
+    "polish": "node tools/polish-design.cjs",
+    "demo-a3": "node tools/make-demo-a3.cjs",
+    "solve": "node tools/solve-final.cjs",
+    "audio": "node tools/render-audio.cjs",
+    "figures": "node tools/make-figures.cjs",
+    "fabrication": "node tools/make-fabrication.cjs",
+    "report": "node tools/build-report.cjs",
+    "smoke-report": "node tools/smoke-report.cjs",
+    "serve": "node tools/serve.cjs",
+    "all": "node tools/run-all.cjs"
+  }
+}

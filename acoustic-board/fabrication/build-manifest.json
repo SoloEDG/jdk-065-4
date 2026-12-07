@@ -1,0 +1,95 @@
+{
+ "generatedAt": "2026-12-07T06:48:41.765Z",
+ "network": {
+  "generation": 3,
+  "scaleMmPerUnit": 200,
+  "nodes": 76,
+  "edges": 205
+ },
+ "chosenPair": {
+  "r1": 63,
+  "r2": 28,
+  "outerIndex": [
+   3,
+   8
+  ],
+  "sepDeg": 180
+ },
+ "source": 38,
+ "stripCounts": {
+  "H": 120,
+  "D": 85
+ },
+ "stripTotalM": {
+  "H": 6.14,
+  "D": 4.4
+ },
+ "stockBars": {
+  "H": 13,
+  "D": 10
+ },
+ "kitCounts": {
+  "K0": 35,
+  "K1": 12,
+  "K2": 9,
+  "K3": 17,
+  "SRC": 1,
+  "RCV": 2
+ },
+ "metricsA2": {
+  "ok": true,
+  "deficit": 0,
+  "margin": 2.924,
+  "R1": {
+   "band": {
+    "minDb": -8.24,
+    "maxDb": -0.11,
+    "meanDb": -3.53,
+    "minFreq": 200,
+    "maxFreq": 760,
+    "n": 561
+   },
+   "xt": {
+    "minDb": -39.32,
+    "maxDb": -18.32,
+    "meanDb": -26.78,
+    "minFreq": 2441,
+    "maxFreq": 1582,
+    "n": 1551
+   }
+  },
+  "R2": {
+   "band": {
+    "minDb": -9.07,
+    "maxDb": 2.91,
+    "meanDb": -4.08,
+    "minFreq": 2137,
+    "maxFreq": 2667,
+    "n": 1551
+   },
+   "xt": {
+    "minDb": -30.35,
+    "maxDb": -19.96,
+    "meanDb": -24.11,
+    "minFreq": 732,
+    "maxFreq": 560,
+    "n": 561
+   }
+  }
+ },
+ "uncertaintyYield": 0.933,
+ "sweepError": {
+  "R1": {
+   "rms": 0.04,
+   "maxAbs": 0.17,
+   "mean": 0,
+   "n": 43
+  },
+  "R2": {
+   "rms": 0.02,
+   "maxAbs": 0.15,
+   "mean": 0,
+   "n": 43
+  }
+ }
+}

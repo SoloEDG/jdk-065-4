@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>准晶边网双音段声学样板 · 交互报告</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="phi">φ</span>
+    <div>
+      <h1>准晶边网 · 双音段声学路由样板</h1>
+      <p>十重对称黄金三角形边网（gen-3，与工坊 <code>makeTiling(3)</code> 同构）｜76 节点 · 205 条段 · 两种导声条 H/D · 四种节点套件 K0–K3</p>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#overview">总览</a>
+    <a href="#network">边网与回路</a>
+    <a href="#response">响应与规格</a>
+    <a href="#sweep">扫频复核</a>
+    <a href="#uncertainty">材料误差</a>
+    <a href="#audio">试听</a>
+    <a href="#build">拼装交付</a>
+  </nav>
+</header>
+
+<main>
+<section id="overview" class="section">
+  <h2><span class="sec-no">01</span> 设计总览与结论</h2>
+  <div id="summary-cards" class="cards"></div>
+  <div class="card">
+    <h3>两条名义路线的连通性（S→R1 / S→R2 最短路径）</h3>
+    <div id="routes-table"></div>
+    <h3>布置对比（密网格 1 Hz 复核，规格阈值见下）</h3>
+    <div id="metrics-table"></div>
+    <p class="note">规格：R1 低段 B1 = 200–760 Hz（音段一）；R2 高段 B2 = 1150–2700 Hz（音段二）。
+      通带要求带内最差点 ≥ <b id="spec-pass"></b> dB、均值 ≥ <b id="spec-mean"></b> dB；异段串音峰值 ≤ <b id="spec-xt"></b> dB。
+      模型约定源节点压力 P<sub>S</sub>=1 Pa、接收端为高阻压力测点，dB = 20log₁₀|P<sub>R</sub>/P<sub>S</sub>|。</p>
+    <div class="figure-links" id="figure-links"></div>
+  </div>
+</section>
+
+<section id="network" class="section">
+  <h2><span class="sec-no">02</span> 边网、可点回路与节点联动</h2>
+  <div class="grid-net">
+    <div class="card map-card">
+      <div id="network-svg"></div>
+      <p class="hint">🖱 点击任意<b>边</b>可在 H 硬条 / D 阻尼条间切换（实时重算）；点击<b>节点</b>后在右侧切换 K0–K3 开口/阻尼；
+        在右侧选择回路可在图上品红高亮其全部条段。任意共享节点的改动会同时改变 R1 与 R2 两条响应。</p>
+    </div>
+    <div class="card side-panel">
+      <h3>布置载入</h3>
+      <div id="arr-buttons" class="btn-row"></div>
+      <h3>选中节点</h3>
+      <div id="node-panel" class="node-panel"><span class="muted">点击板图上的节点（S/R 为固定硬件端）。</span></div>
+      <h3>主导回路</h3>
+      <div id="loop-quick" class="chip-row"></div>
+      <select id="loop-select" class="loop-select" aria-label="选择回路"></select>
+      <div id="loop-info" class="loop-info"></div>
+      <div id="loop-chart"></div>
+      <h3>谷点回路反事实排名（吸声 α×12 后接收端变化）</h3>
+      <div id="loop-rank" class="rank-list"></div>
+    </div>
+  </div>
+</section>
+
+<section id="response" class="section">
+  <h2><span class="sec-no">03</span> 两个接收端的通带与串音</h2>
+  <div class="card">
+    <div class="chart-toolbar">
+      <div id="resp-arr-buttons" class="btn-row"></div>
+      <div id="resp-badges" class="badges"></div>
+      <div id="resp-cursor" class="cursor-readout"></div>
+    </div>
+    <div id="resp-chart"></div>
+    <p class="hint">实线 = 当前布置；底色黄=B1 低段通带、青=B2 高段通带；绿线=通带限、红线=串音限。
+      切换布置查看预计算密曲线；在边网页做任何编辑后此处自动转为「自定义（实时求解）」。</p>
+  </div>
+</section>
+
+<section id="sweep" class="section">
+  <h2><span class="sec-no">04</span> 未参与设计的扫频复核</h2>
+  <div class="card">
+    <div id="sweep-stats" class="stats-row"></div>
+    <div id="sweep-chart"></div>
+    <details class="data-details"><summary>48 个独立对数频点：引擎解 vs 交付 WAV 反卷积</summary><div id="sweep-table" class="table-scroll"></div></details>
+    <p class="hint">扫频为 80–3600 Hz、6 s 对数扫频，设计搜索只使用 200–760 / 1150–2700 的离散网格，扫频内容未参与任何布置选择。
+      复核直接读取 <code>out/audio/sweep-R1-A2.wav</code> / <code>sweep-R2-A2.wav</code>（16-bit、含低底噪）反卷积。</p>
+  </div>
+</section>
+
+<section id="uncertainty" class="section">
+  <h2><span class="sec-no">05</span> 仍不确定的材料误差</h2>
+  <div class="card">
+    <div id="unc-stats" class="stats-row"></div>
+    <div id="unc-chart"></div>
+    <p class="hint">240 次蒙特卡洛：H 条 c±2% / α±20% / Zc±5%；D 条 c±4% / α±25% / Zc±10%；节点阻尼 R±30–35%。
+      色带为 5–95% 区间，实线为中位数。实物装配漏声、切长与插深误差未计入，预期再叠加 ±3–6 dB。</p>
+  </div>
+</section>
+
+<section id="audio" class="section">
+  <h2><span class="sec-no">06</span> 试听实际合成结果</h2>
+  <div class="card">
+    <p class="note">所有音频由 <code>src/acoustic-engine.js</code> 的复响应经 FFT 卷积合成（48 kHz / 16-bit WAV）。
+      每个布置的两个接收端使用同一试听增益（按该布置峰值归一），故布置内 R1/R2 的相对电平与串音为模型原值；
+      若浏览器在 <code>file://</code> 下无法播放，请运行 <code>node tools/serve.cjs</code> 后访问 <code>http://127.0.0.1:8090/report/</code>。</p>
+    <div id="audio-groups" class="audio-groups"></div>
+  </div>
+</section>
+
+<section id="build" class="section">
+  <h2><span class="sec-no">07</span> 可实际拼装的条段、节点与接收结果</h2>
+  <div class="card" id="build-content"></div>
+</section>
+
+<footer class="footer">
+  <span>准晶边网声学样板 · 零依赖 Node 求解/合成管线 · 数据与图表均由脚本生成，无手工数值</span>
+  <span>生成时间 <span id="gen-time"></span></span>
+</footer>
+</main>
+
+<script src="acoustic-engine.js"></script>
+<script src="report-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

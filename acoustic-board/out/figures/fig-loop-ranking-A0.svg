@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="456" viewBox="0 0 1000 456" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+<rect width="1000" height="456" fill="#fbfaf6"/>
+<text x="500" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2d3a">主导回路归因：A0 基准在 2272 Hz 的最深抵消谷（R2）</text>
+<text x="500" y="46" text-anchor="middle" font-size="12.5" fill="#6a7682">谷深 -47.3 dB；对每条候选回路施加 α×12 吸声后重解全网</text>
+<line x1="170" x2="170" y1="58" y2="404" stroke="#e8e4d8"/>
+<text x="170" y="422" text-anchor="middle" font-size="12" fill="#5a6672">0</text>
+<line x1="331.3025656596326" x2="331.3025656596326" y1="58" y2="404" stroke="#e8e4d8"/>
+<text x="331.3025656596326" y="422" text-anchor="middle" font-size="12" fill="#5a6672">5</text>
+<line x1="492.6051313192652" x2="492.6051313192652" y1="58" y2="404" stroke="#e8e4d8"/>
+<text x="492.6051313192652" y="422" text-anchor="middle" font-size="12" fill="#5a6672">10</text>
+<line x1="653.9076969788978" x2="653.9076969788978" y1="58" y2="404" stroke="#e8e4d8"/>
+<text x="653.9076969788978" y="422" text-anchor="middle" font-size="12" fill="#5a6672">15</text>
+<line x1="815.2102626385304" x2="815.2102626385304" y1="58" y2="404" stroke="#e8e4d8"/>
+<text x="815.2102626385304" y="422" text-anchor="middle" font-size="12" fill="#5a6672">20</text>
+<text x="160" y="85" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C79 · 4 边</text>
+<rect x="170" y="69" width="217.1" height="22" rx="4" fill="#9fb6bd" opacity="0.9"/>
+<text x="395.1" y="85" font-size="12.5" fill="#2c3a47">Δ吸声 6.73 dB</text>
+<text x="160" y="119" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C78 · 14 边</text>
+<rect x="170" y="103" width="218.1" height="22" rx="4" fill="#9fb6bd" opacity="0.9"/>
+<text x="396.1" y="119" font-size="12.5" fill="#2c3a47">Δ吸声 6.76 dB</text>
+<text x="160" y="153" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C80 · 5 边</text>
+<rect x="170" y="137" width="222.9" height="22" rx="4" fill="#9fb6bd" opacity="0.9"/>
+<text x="400.9" y="153" font-size="12.5" fill="#2c3a47">Δ吸声 6.91 dB</text>
+<text x="160" y="187" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C92 · 3 边</text>
+<rect x="170" y="171" width="225.8" height="22" rx="4" fill="#9fb6bd" opacity="0.9"/>
+<text x="403.8" y="187" font-size="12.5" fill="#2c3a47">Δ吸声 7 dB</text>
+<text x="160" y="221" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C76 · 14 边</text>
+<rect x="170" y="205" width="240.3" height="22" rx="4" fill="#9fb6bd" opacity="0.9"/>
+<text x="418.3" y="221" font-size="12.5" fill="#2c3a47">Δ吸声 7.45 dB</text>
+<text x="160" y="255" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C75 · 6 边</text>
+<rect x="170" y="239" width="252.6" height="22" rx="4" fill="#9fb6bd" opacity="0.9"/>
+<text x="430.6" y="255" font-size="12.5" fill="#2c3a47">Δ吸声 -7.83 dB</text>
+<text x="160" y="289" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C54 · 5 边</text>
+<rect x="170" y="273" width="255.2" height="22" rx="4" fill="#3a929d" opacity="0.9"/>
+<text x="433.2" y="289" font-size="12.5" fill="#2c3a47">Δ吸声 7.91 dB</text>
+<text x="160" y="323" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C53 · 4 边</text>
+<rect x="170" y="307" width="258.4" height="22" rx="4" fill="#3a929d" opacity="0.9"/>
+<text x="436.4" y="323" font-size="12.5" fill="#2c3a47">Δ吸声 8.01 dB</text>
+<text x="160" y="357" text-anchor="end" font-size="13" font-weight="400" fill="#2c3a47">C66 · 3 边</text>
+<rect x="170" y="341" width="286.5" height="22" rx="4" fill="#3a929d" opacity="0.9"/>
+<text x="464.5" y="357" font-size="12.5" fill="#2c3a47">Δ吸声 8.88 dB</text>
+<text x="160" y="391" text-anchor="end" font-size="13" font-weight="700" fill="#2c3a47">C49 · 6 边</text>
+<rect x="170" y="375" width="607.1" height="22" rx="4" fill="#d63384" opacity="0.9"/>
+<text x="785.1" y="391" font-size="12.5" fill="#2c3a47">Δ吸声 18.82 dB</text>
+<text x="510" y="444" text-anchor="middle" font-size="13.5" fill="#33414f">对该谷点的回路加吸声反事实响应变化 |ΔdB|（越大越主导）</text>
+</svg>

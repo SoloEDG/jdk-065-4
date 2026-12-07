@@ -1,0 +1,20 @@
+05:50:37 抛光前 A2 密网格(step2): ok=false margin=-0.383 deficit=0.383
+05:51:12   [main] pass 0: J=3.125 deficit=0.35 margin=-0.35 ok=false (34.4s)
+05:51:46   [main] pass 1: J=3.097 deficit=0.31 margin=-0.31 ok=false (34.3s)
+05:52:20   [main] pass 2: J=3.015 deficit=0.23 margin=-0.23 ok=false (34.0s)
+05:52:54   [main] pass 3: J=3.007 deficit=0.22 margin=-0.22 ok=false (33.9s)
+05:53:28   [main] pass 4: J=3.007 deficit=0.22 margin=-0.22 ok=false (34.1s)
+05:54:02   [kick6] pass 0: J=3.552 deficit=0.80 margin=-0.80 ok=false (34.1s)
+05:54:36   [kick6] pass 1: J=3.408 deficit=0.61 margin=-0.61 ok=false (34.1s)
+05:55:10   [kick6] pass 2: J=3.242 deficit=0.51 margin=-0.51 ok=false (34.0s)
+05:55:44   [kick14] pass 0: J=3.457 deficit=0.70 margin=-0.70 ok=false (33.9s)
+05:56:18   [kick14] pass 1: J=3.062 deficit=0.19 margin=-0.19 ok=false (33.9s)
+05:56:52   [kick14] pass 2: J=3.045 deficit=0.19 margin=-0.19 ok=false (33.9s)
+05:57:26   [kick24] pass 0: J=3.388 deficit=0.58 margin=-0.33 ok=false (33.9s)
+05:58:00   [kick24] pass 1: J=2.959 deficit=0.19 margin=-0.19 ok=false (33.9s)
+05:58:34   [kick24] pass 2: J=2.932 deficit=0.18 margin=-0.18 ok=false (34.0s)
+05:59:08   [kick24] pass 3: J=2.929 deficit=0.19 margin=-0.19 ok=false (34.0s)
+05:59:08   -> kick24 刷新最优 J=2.929
+05:59:08 抛光后 A2 密网格(step2): ok=false margin=-0.191 deficit=0.191
+05:59:08   R1B1 min -8.0 mean -6.9 | R2B2 min -11.7 mean -6.9 | xt -22.4/-13.8
+05:59:08 designs.json 已更新（原搜索 A2 -> designs.A2Search）

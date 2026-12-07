@@ -1,0 +1,32 @@
+{
+ "verifiedAt": "2026-12-07T06:47:30.535Z",
+ "projectRoot": "/workspace/jdk-065-0-1代码生成-4",
+ "method": "esbuild bundle original seed.ts with barrel redirected to subdivide.ts; tile-by-tile comparison",
+ "allIdentical": true,
+ "reports": [
+  {
+   "generation": 2,
+   "sourceTiles": 50,
+   "portTiles": 50,
+   "idMismatch": 0,
+   "kindMismatch": 0,
+   "depthMismatch": 0,
+   "pointCoordinateMismatches": 0,
+   "rawEdgeKeyMultisetIdentical": true,
+   "rawEdgeCount": 150,
+   "identical": true
+  },
+  {
+   "generation": 3,
+   "sourceTiles": 130,
+   "portTiles": 130,
+   "idMismatch": 0,
+   "kindMismatch": 0,
+   "depthMismatch": 0,
+   "pointCoordinateMismatches": 0,
+   "rawEdgeKeyMultisetIdentical": true,
+   "rawEdgeCount": 390,
+   "identical": true
+  }
+ ]
+}
